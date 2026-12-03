@@ -163,8 +163,11 @@ class BookBuyTest(unittest.TestCase):
         for _, output, count in self.ENTRY_POINTS:
             with self.subTest(output=output):
                 page = Page((site / output).read_text())
+                # Related-post preview cards may quote another article's CTA
+                # in the summary, but only the exact CTA labels are links to buy.
+                labels = {'choose a retailer', 'baghdad to brooklyn: choose a retailer'}
                 ctas = [(attrs, label) for attrs, label in page.links
-                        if 'choose a retailer' in label.lower()]
+                        if label.lower().removesuffix(' →') in labels]
                 self.assertEqual(len(ctas), count)
                 for attrs, _ in ctas:
                     self.assertEqual(attrs['href'], '/buy/')
