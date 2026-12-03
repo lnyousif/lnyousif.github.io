@@ -8,8 +8,6 @@ image: /assets/img/book-cover.jpg
 
 <link rel="stylesheet" href="{{ '/assets/css/author-home.css' | relative_url }}" />
 
-{% assign amazon_url = 'https://www.amazon.com/dp/B0HHG9M6J1' %}
-
 <div class="ly-home ly-home--page ly-excerpt">
   <header class="ly-city__head">
     <span class="ly-eyebrow">An excerpt from the memoir</span>
@@ -94,8 +92,8 @@ image: /assets/img/book-cover.jpg
       is available now.
     </p>
     <div class="ly-press__links">
-      <a class="ly-btn ly-btn--primary" href="{{ amazon_url }}" target="_blank" rel="noopener noreferrer">
-        Buy the print edition &rarr;
+      <a class="ly-btn ly-btn--primary" href="{{ '/buy/' | relative_url }}">
+        Choose a retailer &rarr;
       </a>
       <a class="ly-btn ly-btn--ghost" href="{{ '/pages/baghdad-to-brooklyn/' | relative_url }}">About the book</a>
     </div>
