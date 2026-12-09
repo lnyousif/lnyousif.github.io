@@ -8,7 +8,7 @@ tags: [ memoir, writing, iraq, brooklyn, release ]
 
 It's real, and it finally has a date.
 
-*Update: the book is out now — [buy it on Amazon](https://a.co/d/01NEp0rj).*
+*Update: the book is out now — [choose a retailer]({{ '/buy/' | relative_url }}).*
 
 **Baghdad To Brooklyn** — the memoir I've been writing, in one form or another, since 2002 — is coming out **late August 2026**.
 
@@ -29,7 +29,7 @@ This isn't a hero's story. It's the story of an ordinary person facing a few lim
 If any of that sounds like your kind of book:
 
 - **It's published** — August 25, 2026, Manhattan Book Group.
-- **Buy it** — [Baghdad To Brooklyn on Amazon](https://a.co/d/01NEp0rj).
+- **Buy it** — [Baghdad To Brooklyn: choose a retailer]({{ '/buy/' | relative_url }}).
 - **Not sure yet?** *Kirkus Reviews* made it a “Get It” pick — [read the review](https://www.kirkusreviews.com/book-reviews/laith-yousif/baghdad-to-brooklyn/).
 
 Thank you for being here early. It means a lot to share this one.

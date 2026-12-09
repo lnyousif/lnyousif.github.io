@@ -1,4 +1,5 @@
 """Offline checks for the curated buying page. Run: python -m unittest discover -s tests."""
+import os
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
@@ -12,6 +13,8 @@ class Page(HTMLParser):
         super().__init__()
         self.elements = []
         self.retailer_groups = {}
+        self.links = []
+        self._link = None
         self._retailer_group = None
         self._retailer_link = None
         self.feed(text)
@@ -19,6 +22,8 @@ class Page(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         self.elements.append((tag, attrs))
+        if tag == 'a' and 'href' in attrs:
+            self._link = [attrs, []]
         if tag == 'ul' and 'retailers' in attrs.get('class', '').split():
             self._retailer_group = attrs.get('aria-labelledby')
             self.retailer_groups[self._retailer_group] = []
@@ -26,10 +31,16 @@ class Page(HTMLParser):
             self._retailer_link = [attrs['href'], []]
 
     def handle_data(self, data):
+        if self._link is not None:
+            self._link[1].append(data)
         if self._retailer_link is not None:
             self._retailer_link[1].append(data)
 
     def handle_endtag(self, tag):
+        if tag == 'a' and self._link is not None:
+            attrs, chunks = self._link
+            self.links.append((attrs, ' '.join(''.join(chunks).split())))
+            self._link = None
         if tag == 'a' and self._retailer_link is not None:
             href, chunks = self._retailer_link
             label = ' '.join(chunk.strip() for chunk in chunks if chunk.strip())
@@ -122,6 +133,45 @@ class BookBuyTest(unittest.TestCase):
         self.assertNotIn('especially around the 25th anniversary', home)
         self.assertNotIn('Press resources for the 25th anniversary', press)
         self.assertNotIn('https://a.co/d/01NEp0rj', press)
+
+    # Source and published paths for the five older purchase links.
+    ENTRY_POINTS = (
+        ('_pages/baghdad-to-brooklyn.md', 'pages/baghdad-to-brooklyn/index.html', 1),
+        ('excerpt.html', 'excerpt/index.html', 1),
+        ('_posts/btob/2026/2026-04-26-announcing-baghdad-to-brooklyn.md',
+         'posts/announcing-baghdad-to-brooklyn/index.html', 1),
+        ('_posts/btob/2026/2026-07-24-baghdad-to-brooklyn-release-date.md',
+         'posts/baghdad-to-brooklyn-release-date/index.html', 2),
+    )
+
+    def test_older_purchase_ctas_use_retailer_choice(self):
+        target = "{{ '/buy/' | relative_url }}"
+        for source, _, count in self.ENTRY_POINTS:
+            with self.subTest(source=source):
+                text = (ROOT / source).read_text()
+                self.assertEqual(text.count(target), count)
+                self.assertEqual(text.lower().count('choose a retailer'), count)
+                self.assertNotIn('https://a.co/d/01NEp0rj', text)
+                self.assertNotIn('amazon_url', text)
+                self.assertNotIn('https://www.amazon.com/dp/B0HHG9M6J1', text)
+
+    @unittest.skipUnless(os.getenv('BOOK_BUY_RENDERED_ROOT'), 'run after Jekyll build')
+    def test_rendered_older_purchase_ctas_reach_existing_page(self):
+        site = ROOT / os.environ['BOOK_BUY_RENDERED_ROOT']
+        landing = Page((site / 'buy/index.html').read_text())
+        self.assertEqual(sum(len(group) for group in landing.retailer_groups.values()), 6)
+        for _, output, count in self.ENTRY_POINTS:
+            with self.subTest(output=output):
+                page = Page((site / output).read_text())
+                # Related-post preview cards may quote another article's CTA
+                # in the summary, but only the exact CTA labels are links to buy.
+                labels = {'choose a retailer', 'baghdad to brooklyn: choose a retailer'}
+                ctas = [(attrs, label) for attrs, label in page.links
+                        if label.lower().removesuffix(' →') in labels]
+                self.assertEqual(len(ctas), count)
+                for attrs, _ in ctas:
+                    self.assertEqual(attrs['href'], '/buy/')
+                    self.assertNotEqual(attrs.get('target'), '_blank')
 
 
 if __name__ == '__main__':

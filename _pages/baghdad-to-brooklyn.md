@@ -6,10 +6,6 @@ description: Baghdad to Brooklyn — An Ordinary Journey Through Extraordinary T
 image: /assets/img/book-cover.jpg
 ---
 
-<!-- TODO (Laith): swap for the canonical Amazon link when you have it.
-     Built from ASIN B0HHG9M6J1. -->
-{% assign amazon_url = 'https://www.amazon.com/dp/B0HHG9M6J1' %}
-
 {% assign book_cover = site.static_files | where: 'path', '/assets/img/book-cover.jpg' | first %}
 
 <link rel="stylesheet" href="{{ '/assets/css/author-home.css' | relative_url }}" />
@@ -25,8 +21,8 @@ image: /assets/img/book-cover.jpg
       </p>
 
       <div class="ly-cta">
-        <a class="ly-btn ly-btn--primary" href="{{ amazon_url }}" target="_blank" rel="noopener noreferrer">
-          Buy the print edition &rarr;
+        <a class="ly-btn ly-btn--primary" href="{{ '/buy/' | relative_url }}">
+          Choose a retailer &rarr;
         </a>
         <a class="ly-btn ly-btn--ghost" href="#excerpt">Read an excerpt</a>
       </div>

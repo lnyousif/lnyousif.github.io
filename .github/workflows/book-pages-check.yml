@@ -6,6 +6,10 @@ on:
       - 'assets/css/book-buy.css'
       - 'index.html'
       - 'press/index.html'
+      - '_pages/baghdad-to-brooklyn.md'
+      - 'excerpt.html'
+      - '_posts/btob/2026/2026-04-26-announcing-baghdad-to-brooklyn.md'
+      - '_posts/btob/2026/2026-07-24-baghdad-to-brooklyn-release-date.md'
       - 'tests/test_book_buy.py'
       - '.github/workflows/book-pages-check.yml'
 permissions:
@@ -27,3 +31,7 @@ jobs:
         run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
+      - name: Check rendered purchase links
+        run: python -m unittest discover -s tests -v
+        env:
+          BOOK_BUY_RENDERED_ROOT: _site
