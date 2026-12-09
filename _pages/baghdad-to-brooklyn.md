@@ -15,6 +15,8 @@ image: /assets/img/book-cover.jpg
 
   <div class="ly-book__top">
     <div>
+      {% include book-bestseller.html %}
+
       <p class="ly-hook">
         I left Baghdad to get away from buildings getting blown up. I moved to
         New York. My first job was in the World Trade Center. Then 9/11 happened.

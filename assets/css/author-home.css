@@ -710,3 +710,36 @@ article:has(.ly-home--page) > .dynamic-title { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .ly-teaser, .ly-teaser__go { transition: none; }
 }
+
+/* Amazon bestseller recognition shared by the homepage and book page. */
+.ly-bestseller {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid var(--lyt-line);
+  border-radius: 12px;
+  background: var(--lyt-surface);
+}
+.ly-bestseller__seal {
+  display: block;
+  flex: 0 0 auto;
+  width: 132px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.ly-bestseller .ly-bestseller__text {
+  flex: 1 1 180px;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--lyt-muted);
+}
+.ly-bestseller__text strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--lyt-ink);
+}
