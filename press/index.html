@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
   <head>
@@ -18,24 +21,18 @@
     />
     <meta property="og:url" content="https://www.laithyousif.com/press/" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-
+    <link rel="stylesheet" href="/assets/css/journal.css" />
     <style>
       :root {
-        --paper: #f5f3ee;
-        --ink: #1b1e20;
-        --petrol: #22333b; /* headings */
-        --brass: #8c6412; /* single accent, matches the printed one-sheet */
-        --quiet: #6d6a63; /* secondary text */
-        --hair: #d9d3c6; /* rules */
+        --paper: var(--journal-paper);
+        --ink: var(--journal-ink);
+        --petrol: var(--journal-ink);
+        --brass: var(--journal-rust);
+        --quiet: var(--journal-quiet);
+        --hair: var(--journal-line);
 
-        --serif: "Newsreader", Georgia, "Times New Roman", serif;
-        --sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+        --serif: var(--journal-serif);
+        --sans: var(--journal-sans);
 
         --measure: 64ch; /* keeps body lines readable */
       }
@@ -273,9 +270,11 @@
     </style>
   </head>
 
-  <body>
+  <body class="journal-standalone">
     <main class="page">
+      <header class="journal-masthead">{% include journal-nav.html %}</header>
       <header class="hero">
+        <h1>Press &amp; speaking</h1>
         <p class="book">
           <strong>Baghdad to Brooklyn</strong> — a memoir by Laith Yousif.
           Manhattan Book Group, published September 2026.

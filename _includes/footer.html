@@ -1,0 +1,8 @@
+<footer class="journal-footer" aria-label="Site information">
+  <div>© {{ 'now' | date: '%Y' }} <a href="{{ '/about/' | relative_url }}">{{ site.title }}</a>. {{ site.data.locales[include.lang].copyright.brief }}</div>
+  <nav aria-label="Footer navigation">
+    <a href="{{ '/press/' | relative_url }}">Speaking &amp; press</a>
+    <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    <a href="https://github.com/cotes2020/jekyll-theme-chirpy">Chirpy</a>
+  </nav>
+</footer>
