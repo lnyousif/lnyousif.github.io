@@ -1,54 +1,28 @@
-#  The contact options.
-
-- type: github
-  icon: "fab fa-github"
-
 - type: bluesky
-  icon: "fa-brands fa-bluesky"
-
+  label: Bluesky
+- type: github
+  label: GitHub
 - type: linkedin
-  icon: "fab fa-linkedin" # icons powered by <https://fontawesome.com/>
-
-- type: email
-  icon: "fas fa-envelope"
-  noblank: true # open link in current tab
-
-- type: rss
-  icon: "fas fa-rss"
-  noblank: true
-# Uncomment and complete the url below to enable more contact options
-
-- type: mastodon
-  icon: "fab fa-mastodon" # icons powered by <https://fontawesome.com/>
-
-- type: linkedin
-  icon: "fab fa-linkedin" # icons powered by <https://fontawesome.com/>
-  url: "https://www.linkedin.com/in/laithyousif/" # Fill with your LinkedIn profile link
-
-- type: stack-overflow
-  icon:
-    "fab fa-stack-overflow"
-    # Fill with your Bluesky profile link
-#  url: "https://stackoverflow.com/users/12345678/laith-yousif" # Fill with your Stack Overflow profile link
-
-- type: reddit
-  icon: "fa-brands fa-reddit"
-  url: "https://www.reddit.com/user/AbuNawas_NY/" # Fill with your Reddit profile link
-
-- type: threads
-  icon:
-    "fa-brands fa-threads"
-    # Fill with your Threads profile link
-  url: "https://www.threads.net/@lnyousif" # Fill with your Threads profile link
-
-- type: facebook
-  icon: "fab fa-facebook"
-  url: "https://www.facebook.com/laithyousif" # Fill with your
-
-- type: twitter
-  icon: "fab fa-twitter"
-  url: "https://twitter.com/lnyousif" # Fill with your Twitter
-
+  label: LinkedIn
+  url: https://www.linkedin.com/in/laithyousif/
 - type: instagram
-  icon: "fab fa-instagram"
-  url: "https://www.instagram.com/laithnyousif/" # Fill with your
+  label: Instagram
+  url: https://www.instagram.com/laithnyousif/
+- type: threads
+  label: Threads
+  url: https://www.threads.net/@lnyousif
+- type: twitter
+  label: X
+- type: tiktok
+  label: TikTok
+  url: https://www.tiktok.com/@laith.n.yousif
+- type: facebook
+  label: Facebook
+  url: https://www.facebook.com/laithyousif
+- type: reddit
+  label: Reddit
+  url: https://www.reddit.com/user/AbuNawas_NY/
+- type: email
+  label: Email
+- type: rss
+  label: RSS

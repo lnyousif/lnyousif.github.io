@@ -1,7 +1,21 @@
-<a class="journal-signature" href="{{ '/' | relative_url }}">{{ site.title }}<span aria-hidden="true">.</span></a>
+<a class="journal-signature" href="{{ '/' | relative_url }}">
+  {% if site.avatar %}
+    <img class="journal-portrait" src="{{ '/assets/img/avatar-sidebar.jpg' | relative_url }}" alt="" width="80" height="80">
+  {% endif %}
+  <span class="journal-name">{{ site.title }}<span aria-hidden="true">.</span></span>
+</a>
+
 <nav class="journal-nav" aria-label="Main navigation">
-  <a href="{{ '/pages/baghdad-to-brooklyn/' | relative_url }}">Book</a>
-  <a href="{{ '/posts/' | relative_url }}">Writing</a>
-  <a href="{{ '/tags/comedy/' | relative_url }}">Comedy</a>
-  <a href="{{ '/about/' | relative_url }}">About</a>
+  <a href="{{ '/pages/baghdad-to-brooklyn/' | relative_url }}"{% if page.url == '/pages/baghdad-to-brooklyn/' %} aria-current="page"{% endif %}>Book</a>
+  <a href="{{ '/posts/' | relative_url }}"{% if page.url == '/posts/' %} aria-current="page"{% endif %}>Writing</a>
+  <a href="{{ '/tags/comedy/' | relative_url }}"{% if page.url == '/tags/comedy/' %} aria-current="page"{% endif %}>Comedy</a>
+  <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
 </nav>
+
+<div class="journal-extra-desktop">
+  {% include journal-sidebar-extras.html %}
+</div>
+<details class="journal-extra-mobile">
+  <summary>More links</summary>
+  {% include journal-sidebar-extras.html %}
+</details>
