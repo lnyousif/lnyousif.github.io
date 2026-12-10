@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
   <head>
@@ -11,12 +14,13 @@
     <meta property="og:description" content="An Ordinary Journey Through Extraordinary Times. A memoir by Laith Yousif." />
     <meta property="og:url" content="https://www.laithyousif.com/buy/" />
     <meta property="og:image" content="https://www.laithyousif.com/assets/img/book-cover.jpg" />
+    <link rel="stylesheet" href="/assets/css/journal.css" />
     <link rel="stylesheet" href="/assets/css/book-buy.css" />
   </head>
-  <body>
+  <body class="journal-standalone">
     <a class="skip-link" href="#book">Skip to book</a>
     <div class="page">
-      <nav aria-label="Author website"><a href="/">Laith Yousif</a><a href="/press/">Press resources</a></nav>
+      <header class="journal-masthead">{% include journal-nav.html %}</header>
       <main id="book">
         <header class="book">
           <img src="/assets/img/book-cover.jpg" alt="Baghdad to Brooklyn book cover" width="400" height="600" />

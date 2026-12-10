@@ -1,0 +1,42 @@
+---
+layout: default
+---
+<section class="journal-archive">
+  <p class="journal-label">The journal</p>
+  <h1>Writing archive</h1>
+  <p class="journal-lede">Essays, old dispatches, and notes on technology.</p>
+
+  <nav class="journal-topics" aria-label="Browse by topic">
+    <span class="journal-label">Topics</span>
+    <a href="{{ '/tags/memoir/' | relative_url }}">Memoir</a>
+    <a href="{{ '/categories/iraq-blog/' | relative_url }}">Iraq</a>
+    <a href="{{ '/tags/comedy/' | relative_url }}">Comedy</a>
+    <a href="{{ '/pages/blabbing/' | relative_url }}">Technology</a>
+    <a href="{{ '/categories/' | relative_url }}">Categories</a>
+    <a href="{{ '/tags/' | relative_url }}">All tags</a>
+  </nav>
+
+  {% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+  <div class="journal-years">
+    <h2 class="journal-label">Browse by year</h2>
+    <nav aria-label="Browse by year">
+      {% for year in years %}
+        <a href="#year-{{ year.name }}">{{ year.name }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+
+  {% for year in years %}
+    <section class="journal-year" id="year-{{ year.name }}">
+      <h2>{{ year.name }}</h2>
+      <ul>
+        {% for post in year.items %}
+          <li>
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %d' }}</time>
+            <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+</section>
