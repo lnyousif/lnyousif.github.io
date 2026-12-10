@@ -1,0 +1,38 @@
+<nav class="journal-nav journal-secondary-nav" aria-label="Explore">
+  <a href="{{ '/pages/fbtny/' | relative_url }}"{% if page.url == '/pages/fbtny/' %} aria-current="page"{% endif %}>Iraq archive</a>
+  <a href="{{ '/pages/blabbing/' | relative_url }}"{% if page.url == '/pages/blabbing/' %} aria-current="page"{% endif %}>Tech &amp; projects</a>
+  <a href="{{ '/categories/' | relative_url }}"{% if page.url == '/categories/' %} aria-current="page"{% endif %}>Browse categories</a>
+  <a href="{{ '/press/' | relative_url }}"{% if page.url == '/press/' %} aria-current="page"{% endif %}>Speaking &amp; press</a>
+</nav>
+
+<nav class="journal-social" aria-label="Social profiles and contact">
+  <span class="journal-social-label">Connect</span>
+  <ul>
+    {% for contact in site.data.contact %}
+      {% assign contact_url = contact.url %}
+      {% case contact.type %}
+        {% when 'github' %}
+          {% if site.github.username %}
+            {% assign contact_url = site.github.username | prepend: 'https://github.com/' %}
+          {% endif %}
+        {% when 'bluesky' %}
+          {% if site.bluesky.username %}
+            {% assign contact_url = site.bluesky.username | prepend: 'https://bsky.app/profile/' %}
+          {% endif %}
+        {% when 'twitter' %}
+          {% if site.twitter.username %}
+            {% assign contact_url = site.twitter.username | prepend: 'https://x.com/' %}
+          {% endif %}
+        {% when 'email' %}
+          {% if site.social.email %}
+            {% assign contact_url = site.social.email | prepend: 'mailto:' %}
+          {% endif %}
+        {% when 'rss' %}
+          {% assign contact_url = '/feed.xml' | relative_url %}
+      {% endcase %}
+      {% if contact_url %}
+        <li><a href="{{ contact_url | escape }}">{{ contact.label }}</a></li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</nav>
