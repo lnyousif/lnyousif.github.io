@@ -1,12 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600;700&display=swap');
 
 :root {
-  --journal-paper: #faf5ea;
+  --journal-paper: #f7fbff;
   --journal-ink: #142c40;
   --journal-rust: #93401f;
-  --journal-line: #dccdb9;
+  --journal-line: #d9e5ee;
   --journal-quiet: #475665;
-  --journal-tint: #efe5d4;
+  --journal-tint: #edf5fc;
   --journal-serif: Fraunces, Georgia, serif;
   --journal-sans: "Instrument Sans", system-ui, sans-serif;
   --journal-gutter: clamp(1.125rem, 4vw, 3.5rem);
@@ -333,3 +333,66 @@ main h2.journal-label {
 }
 
 .journal-standalone .journal-nav a { color: var(--journal-ink); }
+
+
+@media (min-width: 992px) {
+  :root { --journal-rail-width: 13.5rem; }
+
+  #main-wrapper,
+  body.journal-standalone {
+    margin-inline-start: var(--journal-rail-width);
+  }
+
+  #topbar-wrapper,
+  .journal-standalone .journal-masthead {
+    position: fixed;
+    inset-block: 0;
+    inset-inline-start: 0;
+    z-index: 10;
+    width: var(--journal-rail-width);
+    padding: 2rem 1.4rem;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-y: auto;
+    background: var(--journal-tint);
+    border-bottom: 0;
+    border-inline-end: 1px solid var(--journal-line);
+  }
+
+  #topbar,
+  #topbar #topbar-title,
+  .journal-standalone .journal-masthead {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 1.6rem;
+  }
+
+  #topbar { padding: 0; }
+
+  #topbar .journal-nav,
+  .journal-standalone .journal-nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: .35rem;
+  }
+
+  .journal-nav a {
+    display: block;
+    padding: .4rem 0;
+  }
+
+  #topbar #search {
+    margin: 0;
+    width: 100%;
+  }
+
+  .journal-search { width: 100%; }
+}
+
+@media (min-width: 1200px) {
+  #main-wrapper .row:has(#toc-wrapper) main {
+    width: min(75%, 42rem);
+  }
+}
