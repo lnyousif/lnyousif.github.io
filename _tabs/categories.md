@@ -1,4 +1,5 @@
 ---
+title: Categories
 layout: categories
 icon: fas fa-vote-yea
 order: 4
