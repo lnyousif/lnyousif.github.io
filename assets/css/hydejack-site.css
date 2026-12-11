@@ -44,7 +44,7 @@ body.dark-mode {
 #_main .journal-archive { padding-block: .5rem 1.6rem; }
 #_main .journal-hero { grid-template-columns: minmax(0, 1fr); }
 #_main .journal-book { max-width: 31rem; }
-#_main .journal-book img { width: 7rem; max-width: 100%; }
+#_main .journal-book > img { width: 7rem; max-width: 100%; }
 #_main .journal-hero h1 { font-family: Fraunces, Georgia, serif; }
 
 .journal-video { aspect-ratio: 16 / 9; }

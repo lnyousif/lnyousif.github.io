@@ -77,7 +77,7 @@ main h2.journal-label {
   border-top: 3px solid var(--journal-rust);
 }
 
-.journal-book img { max-width: 100%; height: auto; }
+.journal-book > img { max-width: 100%; height: auto; }
 .journal-book h2 { margin: 0 0 .4rem; font-size: clamp(1.4rem, 3vw, 2.05rem); line-height: 1.05; }
 .journal-book h2 a { color: var(--journal-ink); text-decoration: none; }
 .journal-book-subtitle { margin-bottom: .45rem; font-size: .86rem; color: var(--journal-quiet); }
@@ -170,7 +170,7 @@ main h2.journal-label {
   .journal-hero,
   .journal-topics-grid { grid-template-columns: 1fr; }
   .journal-book { max-width: 25rem; }
-  .journal-book img { width: 6.5rem; justify-self: center; }
+  .journal-book > img { width: 6.5rem; justify-self: center; }
   .journal-year { grid-template-columns: 1fr; gap: .35rem; }
   .journal-new-writing li { grid-template-columns: 1fr; gap: .2rem; }
 }
@@ -318,4 +318,54 @@ main h2.journal-label {
     padding-top: .75rem;
     border-top: 1px solid var(--journal-line);
   }
+}
+
+/* Amazon bestseller recognition shared by the homepage and book page. */
+.ly-bestseller {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid var(--journal-line);
+  border-radius: 12px;
+  background: var(--journal-paper);
+}
+.ly-bestseller__seal {
+  display: block;
+  flex: 0 0 auto;
+  width: 132px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.ly-bestseller .ly-bestseller__text {
+  flex: 1 1 180px;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--journal-quiet);
+}
+.ly-bestseller__text strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--journal-ink);
+}
+
+.journal-book .ly-bestseller {
+  grid-column: 1 / -1;
+  flex-wrap: nowrap;
+  gap: .65rem;
+  margin: 0;
+  padding: .65rem;
+  border-radius: .45rem;
+}
+
+.journal-book .ly-bestseller__seal { width: clamp(3rem, 5.5vw, 4.25rem); }
+.journal-book .ly-bestseller .ly-bestseller__text {
+  flex-basis: auto;
+  min-width: 0;
+  font-size: .78rem;
+  line-height: 1.35;
 }
