@@ -1,0 +1,10 @@
+<ul class="related-posts">
+  {% assign terms = include.terms | sort %}
+  {% for term in terms %}
+    {% assign slug = term[0] | slugify %}
+    <li>
+      <a class="flip-title" href="{{ slug | append: '/' | prepend: include.root | relative_url }}">{{ term[0] | escape }}</a>
+      <small>({{ term[1].size }})</small>
+    </li>
+  {% endfor %}
+</ul>

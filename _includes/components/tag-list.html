@@ -1,0 +1,14 @@
+{%- if include.tags.size > 0 -%}
+  {{- include.start_with -}}
+  {%- for term in include.tags -%}
+    {%- assign term_url = term | slugify | append: '/' -%}
+    {%- if include.meta == site.featured_categories and include.start_with == 'in ' -%}
+      {%- assign term_url = term_url | prepend: '/categories/' -%}
+    {%- else -%}
+      {%- assign term_url = term_url | prepend: '/tags/' -%}
+    {%- endif -%}
+    <a href="{{ term_url | relative_url }}">{{ term | escape }}</a>
+    {%- unless forloop.last -%}{{ include.separator }}{%- endunless -%}
+  {%- endfor -%}
+  {{- include.end_with -}}
+{%- endif -%}

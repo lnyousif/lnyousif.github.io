@@ -7,8 +7,6 @@ description: Learn about Laith Yousif — author of the memoir Baghdad to Brookl
 image: /assets/img/avatar.png
 ---
 
-# About Laith Yousif
-
 Laith Yousif was born and raised in Baghdad. After completing his Master's degree in Communication Engineering, he decided to leave Iraq, with no clear plan, in search of new opportunities and hope. In 2001, he arrived in the United States and began working at the World Trade Center. Following the tragic events of 9/11, Laith faced a challenging political climate that restricted his ability to return home and see his family. In 2003, he sought asylum in the U.S., and over the years, he continued to advocate for Iraqi refugees, representing their plight to the UNHCR in 2006 and 2007. After years of separation, his family joined him safely in 2010.
 
 Now a U.S. citizen, Laith works in technology and lives in Brooklyn with his wife, son, and daughter.

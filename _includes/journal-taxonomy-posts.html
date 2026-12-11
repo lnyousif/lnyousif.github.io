@@ -1,0 +1,5 @@
+<ul class="related-posts">
+  {% for post in page.posts %}
+    {% include_cached components/post-list-item.html post=post %}
+  {% endfor %}
+</ul>
