@@ -16,6 +16,6 @@ BAGHDAD (IPS) - Not even the elevators work now at Baghdad Medical City, built o
 
 [Read the original Inter Press Service report](https://www.ipsnews.net/2008/09/iraq-the-biggest-hospitals-become-sick/)
 
-## Archive note: What a broken elevator meant for a hospital
+## What a broken elevator meant for a hospital
 
 The story starts with an elevator at Baghdad Medical City, then follows what the breakdown meant for people trying to use the hospital. Families sometimes went to collect medicine on patients’ behalf. Junior doctors had fewer senior colleagues to teach them, and supply shortages could send families to shops for basic items. The report shows how a teaching hospital’s problems reached beyond a single building: they affected both patients in need of care and the training of their future doctors.

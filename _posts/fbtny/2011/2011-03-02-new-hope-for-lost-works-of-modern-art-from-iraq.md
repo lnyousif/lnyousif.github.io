@@ -22,7 +22,7 @@ The aim of MAIA is to map out the modern art’s development in Iraq during the 
 
 Source: IraqCrisis List
 
-## Archive note: When a photograph is all that remains
+## When a photograph is all that remains
 
 The announcement above records the 2011 launch of an archive for modern Iraqi art missing from Baghdad. In a 2026 interview with Qatar Museums, art historian Nada Shabout describes finding images of some missing works and making printouts for an exhibition about the Baghdad Modern Art Group. Visitors could see something of the paintings even when the originals could not be shown. The exhibition identified those printouts as copies.
 

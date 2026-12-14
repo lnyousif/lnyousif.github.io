@@ -15,7 +15,7 @@ Have a look at the two sides of the Standard of Ur. On one side, people bring go
 
 ![The other mosaic panel of the Standard of Ur](/assets/laith/posts/2012/images/tumblr_inline_ntq1m4RP6d1sa3coh_540.png)
 
-## Archive note: Two panels, one possible story
+## Two panels, one possible story
 
 The rows show differences in status, but they are not a chart of three fixed social classes. The British Museum reads the scenes as possibly connected: a victory and the feast that followed it. The object’s original purpose is still unknown, despite the name “Standard.” The museum’s online entry gives you a closer view of the shell figures and the blue lapis lazuli around them.
 

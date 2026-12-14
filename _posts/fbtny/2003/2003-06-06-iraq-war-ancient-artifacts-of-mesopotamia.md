@@ -15,7 +15,7 @@ When the Gulf War ended, looters smuggled thousands of artifacts out of Iraq. Ma
   
 [Iraq War Ancient Artifacts of Mesopotamia](https://ancienthistory.about.com/library/weekly/aa031903a.htm)
 
-## Archive note: Two ways to follow the fate of the collections
+## Two ways to follow the fate of the collections
 
 This clipping points to warnings about the danger war posed to Iraqi archaeology, from objects vulnerable to theft to monuments that could not be moved out of harm’s way. The original article was hosted on About.com. UNESCO’s museum overview is a separate source that describes what happened to the collections, including damage and looting at the National Museum of Iraq in 2003. The Reuters item about the gold of Nimrud offers a specific case: some objects had been moved for safekeeping and were later recovered. Together those sources give readers the broader museum history and one documented recovery.
 

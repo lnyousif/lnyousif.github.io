@@ -11,7 +11,7 @@ image:
 
 I dont think I can say anything more than what  the article says by a friend if mine Haider
 
-## Archive note: The original link is unavailable
+## The original link is unavailable
 
 This post pointed readers to a 2010 *PBS NewsHour* story that Laith credited to his friend Haider. The original text has not been recovered. For a separate account from that period, PBS’s *Wide Angle* followed Iraqis living in Syria and Jordan. The program also followed up with Maan Kaka, who was living in Amman when it first interviewed him and later resettled in Oregon. These links document that different story; they are not a reconstruction of Haider’s article.
 
