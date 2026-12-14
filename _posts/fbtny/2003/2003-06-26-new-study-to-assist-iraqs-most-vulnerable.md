@@ -13,3 +13,9 @@ BAGHDAD 26 June 2003 – UNICEF has teamed up with five international aid organi
 
   
 [New study to assist Iraq’s most vulnerable children launched](https://www.unicef.org/newsline/2003/03pr55iraqstudy.htm)
+
+## Archive note: From a study announcement to a later account
+
+The June 2003 UNICEF announcement describes a study at its start, before there were results to report. UNICEF and aid organizations wanted to understand what put children at risk and how families and communities were already responding. UNICEF’s 2004 report to its Executive Board looks back on a mid-2003 child protection assessment conducted with nongovernmental organizations. It describes that assessment as the first of its kind in Iraq and says it helped identify issues for later work. The announcement explains what the partners intended to learn; the later report shows how UNICEF put that evidence to use.
+
+[Read the related UNICEF Executive Board report (PDF)](https://documents.un.org/doc/undoc/ltd/n04/298/40/pdf/n0429840.pdf#page=5)

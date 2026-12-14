@@ -17,6 +17,11 @@ I insisted on picking stories that resonated with how Iraqis felt at that time. 
 - **[What happened to the missing paintings?](/posts/new-hope-for-lost-works-of-modern-art-from-iraq/).** Follow the archive’s launch and see how a curator displayed images when the originals were still missing.
 - **[How Baghdad listened](/posts/this-is-how-baghdad-music-scene-used-to-be/).** Start with a performance, then read a Baghdad guitarist’s account of hearing records and playing at weddings.
 
+## Follow a thread
+
+- **Iraq on the New York stage:** [*Baghdadi Bath*](/posts/new-yorkers-shown-despair-of-baghdad-in-new-play/) came to La MaMa in Arabic with English subtitles. [*Betrayed*](/posts/betrayed-at-the-culture-project/) began as a journalist’s reporting and reached the stage as a play.
+- **How the collections were lost and found:** [Satellite photographs of looted sites](/posts/iraqs-legacy-of-looted-treasures-is-revealed/) show what was damaged, while [the gold of Nimrud](/posts/iraqi-museum-displays-gold-treasures/) tells the story of objects that made it back.
+
 ## Related project: WikIraqi
 
 WikIraqi was a separate project about spoken Iraqi Arabic for Iraqis growing up abroad. In [a 2008 interview archived by TIME](https://time.com/archive/6942865/laith-yousif-iraqi-9-11-survivor/#:~:text=On%20the%20blogs%20he%20started), Laith describes why preserving the sound of Iraqi speech mattered to him. For a listening comparison, the [UCLA Phonetics Lab Archive](https://archive.phonetics.ucla.edu/Language/ACM/acm.html) lists two 1982 recordings of the same fable, “The North Wind and the Sun,” one cataloged as colloquial Iraqi and the other as standard Iraqi. These are UCLA archive recordings, separate from WikIraqi.

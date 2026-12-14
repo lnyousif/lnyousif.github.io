@@ -22,4 +22,8 @@ In the 1970s, Iraq was one of the best countries in the Middle East and North Af
 - Around 800,000 children between the ages of 5 and 14 are working.
 
   
-[New UNICEF Iraq Ambassador Kadhum Al-Sahir highlights needs of the most deprived](https://www.unicef.org/infobycountry/iraq_58476.html)
+[Read UNICEF’s announcement as distributed by WebWire](https://www.webwire.com/ViewPressRel.asp?aId=137311)
+
+## Archive note: The music behind the appointment
+
+When UNICEF named Kadhum Al-Sahir an ambassador for Iraq in May 2011, the singer returned to the country for his first visit in fourteen years, according to UNICEF’s announcement. He introduced “Together for Children,” a song intended to draw attention to children living without reliable schooling, health care and other basic services. This was not his first time using music for that purpose: he had sung “Tathakkar” (“Remember”) at London benefit concerts in 1998. The two songs trace a connection between his work as a musician and his public advocacy for children in Iraq.
