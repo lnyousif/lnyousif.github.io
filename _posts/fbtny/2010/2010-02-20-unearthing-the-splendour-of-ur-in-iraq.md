@@ -9,19 +9,12 @@ image:
   alt: From Baghdad To New York Blogs
 ---
 
-The buried antiquities of Ur could one day outshine those of ancient Egypt, archaeologists at alarge-scale excavation in Iraq believe.
+In 2010, AFP reporter Mehdi Lebouachera visited Ur at Tell al-Muqayyar. Small teams had been working there, and the archaeologists he interviewed wondered what a larger dig might uncover. The original Telegraph address is no longer reliable, but the same report survives in a March 2010 archaeology newsletter.
 
-By Mehdi Lebouachera, in Tell al-Muqayyar for AFP  
-Published: 11:53AM GMT 19 Feb 2010
+[Read Lebouachera’s AFP report in the Hellenic Society of Archaeometry newsletter, pp. 64–65 (PDF)](https://www.archaeometry.org.gr/wp-content/attachments/el/newsletters/newsletter_108.pdf#page=64)
 
-With the country ravaged by war and strife since the 2003 US-led invasion that toppled Saddam  
-Hussein, Baghdad’s struggling government has had greater priorities than funding large-scale digs at  
-Ur - the birth place of Abraham and one of the cradles of civilisation - where only small teams have  
-been working since 2005.
+## Archive note: What the next excavation looked for
 
-“When the (large-scale) excavations restart, tons of antiquities will see the light of day, filling  
-entire museum wings,” enthused Dhaif Moussin, who is in charge of protecting a site that has been  
-prone to looting…“
+Collaborative fieldwork began in 2015, building on earlier Iraqi work. The team focused on the area near the ziggurat, asking what houses and their contents could tell us about work and daily life. That is a different picture of Ur from the one offered by the royal tombs. The project also made field training for Iraqi archaeologists part of the work.
 
-  
-[Unearthing the splendour of Ur in Iraq](https://www.telegraph.co.uk/expat/expatnews/7270478/Unearthing-the-splendour-of-Ur-in-Iraq.html)
+[Read the excavation team’s account](https://www.cambridge.org/core/journals/iraq/article/archaeology-in-the-shadow-of-the-ziggurat-initial-results-of-a-collaborative-programme-at-ur/DA1BFCB273495CC8F35B3DFBE41A16AB) · [Look closely at the Standard of Ur](/posts/have-a-look-at-this-beautiful-sumerian-piece-of/)
