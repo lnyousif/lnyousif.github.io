@@ -148,6 +148,6 @@ Now Go Get Thing Done
 
 ## Archive note: Where a task goes after the inbox
 
-This walkthrough uses Trello as a place to decide what a task means before deciding when to do it. A card can move from the inbox to a next action, to a list of things you are waiting for, or to a place for ideas that can sit for now. That separation is the part worth borrowing even if you use another app. The official Getting Things Done guide gives the method underneath the board. Laith’s follow-up is useful once the first board is in place and you want to see what he kept and what he changed.
+This walkthrough uses Trello as a place to decide what a task means before deciding when to do it. Laith uses labels such as Next Actions, Waiting, and Someday/Maybe to sort cards across boards without moving them to a dedicated board for each status. That separation is the part worth borrowing even if you use another app. The official Getting Things Done guide gives the method underneath the board. Laith’s follow-up is useful once the first board is in place and you want to see what he kept and what he changed.
 
 [Read the official Getting Things Done guide](https://gettingthingsdone.com/what-is-gtd/) · [Read Laith’s follow-up](/posts/gtd-trello-way-revistid/)
