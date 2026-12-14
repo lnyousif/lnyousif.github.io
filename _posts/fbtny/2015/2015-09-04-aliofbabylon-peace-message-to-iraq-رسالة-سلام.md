@@ -9,7 +9,7 @@ image:
   alt: From Baghdad To New York Blogs
 ---
 
-\[youtube https://www.youtube.com/watch?v=FLyT84jSna8?feature=oembed&enablejsapi=1&origin=https://safe.txmblr.com&wmode=opaque&w=500&h=281\]
+[Watch *Peace Message to Iraq · رسالة سلام الى العراق* on AliofBabylon’s YouTube channel](https://www.youtube.com/watch?v=FLyT84jSna8)
 
 [aliofbabylon](https://aliofbabylon.tumblr.com/post/128343599104/peace-message-to-iraq-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%B3%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-my):
 
