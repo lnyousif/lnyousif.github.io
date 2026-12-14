@@ -9,6 +9,6 @@ image:
   alt: From Baghdad To New York Blogs
 ---
 
-![image](/assets/laith/posts/2015/images/tumblr_nu01ua599k1uelmamo1_1280.jpg)
+![Adults and children gather in and around a swimming pool. A man sits at the edge holding an acoustic guitar.](/assets/laith/posts/2015/images/tumblr_nu01ua599k1uelmamo1_1280.jpg)
 
 #IraqiFamily #70′s
