@@ -21,3 +21,13 @@ California-based non-profit organization dedicated to opening up global cultural
 The aim of MAIA is to map out the modern art’s development in Iraq during the twentieth century and be a research tool to scholars, students, authorities, and the general public, as well as raise awareness of the rich modern heritage of Iraq. Furthermore, the creation of an authoritative and public inventory of the collection will not only act as a reminder of their cultural value and thus hopefully hasten their return, but will help combat smuggling and black market dealings of the works.  
 
 Source: IraqCrisis List
+
+## Archive note: When a photograph is all that remains
+
+The announcement above records the 2011 launch of an archive for modern Iraqi art missing from Baghdad. In a 2026 interview with Qatar Museums, art historian Nada Shabout describes finding images of some missing works and making printouts for an exhibition about the Baghdad Modern Art Group. Visitors could see something of the paintings even when the originals could not be shown. The exhibition identified those printouts as copies.
+
+The interview also shows works held by Mathaf. Read the captions alongside the interview: a photograph documenting a missing work and a painting in a museum collection tell different stories about what survived.
+
+[Read the Qatar Museums interview](https://qm.org.qa/en/stories/all-stories/echoes-and-impressions-in-conversation-with-nada-shabout/) · [Read it in Arabic](https://qm.org.qa/ar/stories/all-stories/echoes-and-impressions-in-conversation-with-nada-shabout/)
+
+[Back to the Iraq archive reading guide](/pages/fbtny/)
