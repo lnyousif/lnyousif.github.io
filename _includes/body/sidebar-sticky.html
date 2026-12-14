@@ -27,10 +27,10 @@
         {% endfor %}
       </ul>
     </nav>
-
-    {% assign author = site.data.authors.first[1] | default:site.author %}
-    <div class="sidebar-social">
-      {% include components/social.html author=author %}
-    </div>
   </details>
+
+  {% assign author = site.data.authors.first[1] | default:site.author %}
+  <div class="sidebar-social">
+    {% include components/social.html author=author %}
+  </div>
 </div>
