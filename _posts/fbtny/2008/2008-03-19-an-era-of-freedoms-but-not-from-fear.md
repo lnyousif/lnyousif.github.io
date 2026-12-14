@@ -16,6 +16,6 @@ Hussain Attar-Bashi watched the American-led invasion of Iraq on live TV, his il
 
 [Read Tina Susman’s original Los Angeles Times report](https://www.latimes.com/archives/la-xpm-2008-mar-19-fg-techie19-story.html)
 
-## Archive note: Inside Baghdad’s computer shops
+## Inside Baghdad’s computer shops
 
 Tina Susman reports from Sinaa Street, where Baghdad shoppers could buy computers and satellite equipment more openly than before. That change shows up in the things people could buy and the businesses they could run. But shopkeepers say they still watched what they said and worried about moving around the city. The conversations give the title its meaning: more ways to connect with the world did not make it easier to speak freely with the person across the counter.

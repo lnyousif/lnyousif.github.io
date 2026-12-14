@@ -13,7 +13,7 @@ CNN’s Kyra Phillips takes a look at the Baghdad fashion scene and its struggle
 
 [Read the CNN Newsroom transcript](https://transcripts.cnn.com/show/cnr/date/2008-03-21/segment/04#:~:text=May%20Joseph). Look for May Joseph in the transcript. This is the text of the same report, not the video.
 
-## Archive note: How the dress told the story
+## How the dress told the story
 
 In the March 2008 segment, May Joseph, then director of the Iraqi House of Fashion, explains how the designers chose stories from history and turned them into runway pieces. Phillips closes by showing a hand-embroidered hashmi gown.
 

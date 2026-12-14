@@ -15,6 +15,6 @@ Baghdad – Mohamed al-Rubeiy, the image of a prosperous businessman in a dark b
 
 [Read Jane Arraf’s original Christian Science Monitor report](https://www.csmonitor.com/World/Middle-East/2009/0123/p01s01-wome.html)
 
-## Archive note: What voters wanted from local government
+## What voters wanted from local government
 
 Jane Arraf’s report was filed just before Iraq’s January 2009 provincial elections. She follows a candidate trying to win voters on what local government could deliver, not just whom it represented. Electricity and jobs mattered in interviews. The article also reports that improving local services was a leading concern in a government-funded poll. That makes it a useful snapshot of the campaign, not evidence that sectarian politics had disappeared or that candidates delivered on their promises.

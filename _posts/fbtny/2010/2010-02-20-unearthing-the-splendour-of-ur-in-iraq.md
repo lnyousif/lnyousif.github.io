@@ -13,7 +13,7 @@ In 2010, AFP reporter Mehdi Lebouachera visited Ur at Tell al-Muqayyar. Small te
 
 [Read Lebouachera’s AFP report in the Hellenic Society of Archaeometry newsletter, pp. 64–65 (PDF)](https://www.archaeometry.org.gr/wp-content/attachments/el/newsletters/newsletter_108.pdf#page=64)
 
-## Archive note: What the next excavation looked for
+## What the next excavation looked for
 
 Collaborative fieldwork began in 2015, building on earlier Iraqi work. The team focused on the area near the ziggurat, asking what houses and their contents could tell us about work and daily life. That is a different picture of Ur from the one offered by the royal tombs. The project also made field training for Iraqi archaeologists part of the work.
 

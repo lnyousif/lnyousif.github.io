@@ -37,7 +37,7 @@ I used this computer at work; I could not afford such an advanced machine at the
 
 Year: 1988 CPU: NEC V40 RAM: 512 KB Colors: 4 Hard Disk: None Recording Media: 3.5” Diskette
 
-## Archive note: A computer with no way to save
+## A computer with no way to save
 
 The Aquarius in this story was a home computer Mattel released in 1983. The Science Museum Group’s collection includes an Aquarius and its cassette recorder. Seeing those two objects together helps explain an odd detail in the post: without a recorder, saving a program was not an option on Laith’s setup. Paper was the backup. The 1986 football tracker could change each time he typed it in again, but only if he remembered to update the copy on paper. The museum’s photographs show the equipment; the story above is about what one person actually did with it.
 

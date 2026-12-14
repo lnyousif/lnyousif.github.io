@@ -146,7 +146,7 @@ I will continue posting my shortcuts. But I hope that you find this as a good st
 
 Now Go Get Thing Done
 
-## Archive note: Where a task goes after the inbox
+## Where a task goes after the inbox
 
 This walkthrough uses Trello as a place to decide what a task means before deciding when to do it. Laith uses labels such as Next Actions, Waiting, and Someday/Maybe to sort cards across boards without moving them to a dedicated board for each status. That separation is the part worth borrowing even if you use another app. The official Getting Things Done guide gives the method underneath the board. Laith’s follow-up is useful once the first board is in place and you want to see what he kept and what he changed.
 

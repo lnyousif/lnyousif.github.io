@@ -17,7 +17,7 @@ Dr Eskander’s journal, which appears with his kind permission, starts in Novem
   
 In early December, after consulting the heads of his departments, Dr Eskander re-opened the National Library and Archive even though the security situation remained as bad as before.
 
-## Archive note: Where to start with the diary
+## Where to start with the diary
 
 Saad Eskander’s diary runs from November 2006 through July 2007, when he was directing the Iraq National Library and Archive. The post above describes the damage to the collections. The diary itself follows the people trying to keep the institution working: deciding when it could reopen, looking after what remained, and getting to work when the journey itself was uncertain.
 

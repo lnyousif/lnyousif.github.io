@@ -14,7 +14,7 @@ In early 2007, George Packer published an article in The New Yorker aboutIraqi i
   
 [Betrayed at the Culture Project.](https://www.newyorkcool.com/archives/2008/May/new-york-city-theatre-wendy-r-williams.html)
 
-## Archive note: From reporting to a play
+## From reporting to a play
 
 George Packer’s 2007 reporting followed Iraqis who worked with Americans after the invasion and struggled to find protection. He later adapted those interviews for the Culture Project in New York. The three Iraqis onstage are composite characters, rather than three people whose interviews were transferred directly to the stage. Packer’s magazine piece shows what he reported, while his account of writing the play explains why he brought those stories to a theatre. The old New York Cool review linked above has not been recovered; the links below lead to Packer’s own reporting and account of the adaptation.
 

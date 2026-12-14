@@ -14,7 +14,7 @@ Americans can get a taste of the chaos and danger of Baghdad after the U.S. inva
   
 [Read the Reuters interview as republished by Dawn](https://www.dawn.com/news/921272/new-yorkers-shown-despair-of-baghdad)
 
-## Archive note: A Baghdad play on a New York stage
+## A Baghdad play on a New York stage
 
 When Jawad al-Assadi’s play reached La MaMa in March 2009, New York audiences heard it in Arabic with English subtitles. The action stays in a Baghdad bathhouse, where two brothers who drive buses talk about what it takes to keep working. In the Reuters interview, al-Assadi says he wrote the play after returning briefly to Baghdad in 2005. Dawn’s reprint preserves that interview. Read it alongside the separate account of *Betrayed* to see how two plays about Iraq reached New York through different routes: an Iraqi playwright’s work in translation and a reporter’s adaptation of his interviews.
 

@@ -126,7 +126,7 @@ I will continue posting my shortcuts. But I hope that you find this as a good st
 
 **_Now Go Get Things Done_**
 
-## Archive note: Read this as the second pass
+## Read this as the second pass
 
 The first Trello piece shows how to give a new task somewhere to go. This follow-up looks at what happens after the board has become part of a real routine. If you are building your own version, read the two posts in order and pay attention to the distinction between a card you can act on now and one you need to keep without acting. The official Getting Things Done guide describes the underlying habit in terms of capturing, clarifying, organizing, reviewing and acting. The boards in these posts show one person’s implementation of those habits.
 

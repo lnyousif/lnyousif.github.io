@@ -15,6 +15,6 @@ AMMAN, 13 December 2007 (IRIN) - In a bid to control the flow of migrants from I
 
 [Read the original IRIN report in The New Humanitarian’s archive](https://www.thenewhumanitarian.org/report/75851/iraq-jordan-government-introduces-entry-visas-iraqis)
 
-## Archive note: How crossing the border changed
+## How crossing the border changed
 
 IRIN reported in December 2007 that Jordan was asking Iraqi travelers to get a visa before coming to the border. Officials presented advance approval as a way to avoid long waits only to be refused entry. For another view of life after the crossing, the [archive’s documentary entry](/posts/sharmeen-obaid-films-iraq-the-lost-generation/) follows Iraqis in Jordan and Syria. Neither post describes present-day entry rules.

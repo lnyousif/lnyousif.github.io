@@ -13,7 +13,7 @@ image:
 
 This is how Baghdad music scene used to be , beautiful and elegant
 
-## Archive note: What Baghdad bands listened to
+## What Baghdad bands listened to
 
 In a 2026 interview with the Iraqi newspaper Al-Sabah, Baghdad guitarist Faisal al-Baghdadi recalls how musicians heard Western pop on Iraqi television and on cassettes. He names the Beatles and the Rolling Stones among the bands he heard, remembers buying instruments on Al-Rashid Street, and talks about playing covers at weddings. Those details give a sense of how songs traveled from a television set or cassette into a room full of people.
 
