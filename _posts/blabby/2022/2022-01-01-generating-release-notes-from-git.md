@@ -7,7 +7,9 @@ categories: [blabbing , cheatsheet ]
 tags: [ git, guide ]
 ---
 
-[Source](https://community.sap.com/t5/technology-blogs-by-members/generating-release-notes-from-git-commit-messages-using-basic-shell/ba-p/13370773)
+**Original tutorial: NabiZamani, SAP Community, June 2018.** [Read the published OpenUI5 tutorial](https://community.sap.com/t5/technology-blog-posts-by-members/generating-release-notes-from-git-commit-messages-using-basic-shell/ba-p/13370773).
+
+**Reading note:** This approach works when contributors already put consistent labels in commit subjects. Before using the examples, choose the release tag you actually shipped and make sure you have fetched it. In a repository with several maintenance branches, the tag Git finds automatically may not be the release your readers are upgrading from. [Git’s official log reference](https://git-scm.com/docs/git-log) explains the revision range and message filters.
 
 
 We’re going to use simple commands instead of using one of the many tools available… And keep in mind that there are many options available even when using git commands, the ones listed here are just some of the options you have…
