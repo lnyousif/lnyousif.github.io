@@ -16,3 +16,13 @@ In 2005, with the damage to the library collections greater than had first been 
 Dr Eskander’s journal, which appears with his kind permission, starts in November 2006 and describes the perilous and tragic situation that the Iraq National Library and Archive is operating under and which led to the institution’s temporary closure at the end of that month.  
   
 In early December, after consulting the heads of his departments, Dr Eskander re-opened the National Library and Archive even though the security situation remained as bad as before.
+
+## Archive note: Where to start with the diary
+
+Saad Eskander’s diary runs from November 2006 through July 2007, when he was directing the Iraq National Library and Archive. The post above describes the damage to the collections. The diary itself follows the people trying to keep the institution working: deciding when it could reopen, looking after what remained, and getting to work when the journey itself was uncertain.
+
+Start with Eskander’s introduction, where he explains why he agreed to keep a public diary. Then read the first month alongside this post for his account of the library’s closure.
+
+[Read Eskander’s diary (British Library text, PDF copy)](https://upload.wikimedia.org/wikipedia/commons/7/7b/Diary_of_Saad_Eskander.pdf#page=1)
+
+[Back to the Iraq archive reading guide](/pages/fbtny/)
