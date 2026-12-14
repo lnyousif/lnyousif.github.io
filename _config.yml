@@ -23,9 +23,13 @@ copyright: © Laith Yousif. Some rights reserved.
 
 menu:
   - { title: Home, url: / }
-  - { title: Book, url: /pages/baghdad-to-brooklyn/ }
+  - { title: My Book, url: /pages/baghdad-to-brooklyn/ }
+  - { title: Baghdad To New York, url: /pages/fbtny/ }
+  - { title: Blabbing Wisefully, url: /categories/blabbing/ }
+  - { title: Shahrazad Arabic Poetry, url: /categories/shahrazad/ }
+
+more_menu:
   - { title: Writing, url: /posts/ }
-  - { title: Iraq archive, url: /pages/fbtny/ }
   - { title: Comedy, url: /tags/comedy/ }
   - { title: Tech & projects, url: /pages/blabbing/ }
   - { title: Categories, url: /categories/ }

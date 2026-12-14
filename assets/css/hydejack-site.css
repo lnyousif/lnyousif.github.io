@@ -21,6 +21,27 @@ body.dark-mode {
 }
 
 #_sidebar .sidebar-nav-item { padding-block: .16rem; }
+#_sidebar .sidebar-sticky {
+  width: 100%;
+  max-height: 100vh;
+  max-height: 100dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+#_sidebar .sidebar-more > summary {
+  display: list-item;
+  list-style-position: inside;
+  cursor: pointer;
+  color: white;
+  padding: .55rem 0;
+  border-top: 1px solid #ffffff40;
+}
+#_sidebar .sidebar-more > summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+#_sidebar .sidebar-more .sidebar-nav > ul { margin-top: .45rem; }
+#_sidebar .sidebar-more .sidebar-nav-item { font-size: 1rem; }
 #_sidebar .journal-social-label { color: white; }
 #_sidebar .sidebar-social .journal-social ul {
   display: flex;
