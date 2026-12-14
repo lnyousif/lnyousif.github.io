@@ -109,3 +109,9 @@ My relationship with my family normal like any family relationship. And my only 
 My dreams:  
   
 I always wish peace for every single people. And everything doesn�t belong to me I consider it none of my business. I love the life, and I hate the death, because he always taking from me my lovely people. And I hate sickness. I love music and horses and dogs and cars and am always keep singing and my favorite singers: Backstreet Boys (specially A.J.), Mariah Carey, Whitney Houston, Bryan Adams, and I love watching T.V. and my wish is to be an actress and travel around the world - but my big hope is to be successful.
+
+## Archive note: The diary and the letters
+
+These entries were written by Iraqi students and collected by Ramzi Kysia of the Iraq Peace Team in March 2003. They open with ordinary details of a school day: homework, television and meals with family. The students were also thinking about exams, careers and what the coming war might mean. A related collection published by the Nuclear Age Peace Foundation says Kysia sent it letters from the class. Some passages overlap with the first day of the diary, while the selection and wording differ. Those letters are another route into the students’ writing, not a replacement for the diary preserved here.
+
+[Read the students’ related letters](https://www.wagingpeace.org/letters-from-iraqi-high-school-students/)

@@ -19,3 +19,9 @@ The treasure will be on show from July 3, when the museum’s large Assyrian gal
 "I’m not so optimistic about them because I believe they were taken by professionals,” George said. “I believe they are out of the country now.” He said the loss of these artifacts was a tragedy. “The Iraq museum was maybe the only museum in the world that had a complete chain of human history starting half a million years ago to the beginning of last century. These items were very important links in that chain,” he said. “You could trace the development of art, you could trace the development of philosophy in these things. Now they are missing and that is a great loss not only for the museum, but for the whole of humanity.”  
   
 Source originally [https://www.reuters.com/](https://www.reuters.com/%C2%A0)
+
+## Archive note: What happened after the gold was found
+
+Andrew Marshall’s Reuters dispatch was written shortly after gold from the Assyrian royal tombs at Nimrud was recovered from a vault beneath Baghdad’s Central Bank. The jewelry had been put there for safekeeping before the 1991 war. The later excavation publication records the conservation work and a one-day display at the Iraq Museum on July 3, 2003. That gives readers a way to check what happened after the announcement in the dispatch. Start with the excavation report’s account of the recovery, then read the catalogue for what the objects reveal about the burials.
+
+[Read the excavation publication (PDF)](https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/misc-2016-Nimrud-Queens-Tombs-web.pdf#page=22)
