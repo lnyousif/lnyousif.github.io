@@ -21,6 +21,7 @@ I insisted on picking stories that resonated with how Iraqis felt at that time. 
 
 - **Iraq on the New York stage:** [*Baghdadi Bath*](/posts/new-yorkers-shown-despair-of-baghdad-in-new-play/) came to La MaMa in Arabic with English subtitles. [*Betrayed*](/posts/betrayed-at-the-culture-project/) began as a journalist’s reporting and reached the stage as a play.
 - **How the collections were lost and found:** [Satellite photographs of looted sites](/posts/iraqs-legacy-of-looted-treasures-is-revealed/) show what was damaged, while [the gold of Nimrud](/posts/iraqi-museum-displays-gold-treasures/) tells the story of objects that made it back.
+- **Two ancient cities, two stories:** [Ur’s excavations](/posts/unearthing-the-splendour-of-ur-in-iraq/) ask what daily life looked like near the ziggurat. [Uruk’s conservation story](/posts/iraqs-ancient-uruk-loses-grandeur/) follows a different site, now part of the same World Heritage property.
 
 ## Related project: WikIraqi
 

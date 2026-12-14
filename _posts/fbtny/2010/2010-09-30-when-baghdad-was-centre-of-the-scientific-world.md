@@ -10,7 +10,10 @@ image:
 
 ---
 
-The Bab al-Sharji district in the centre of Baghdad derives its name, which means east gate, from the medieval fortifications of the city. These walls were probably built around the first half of the 10th century. During the brief British stay at the end of the first world war, its gatehouse was used as a garrison church. Nothing of those medieval walls, or the east gate, remains today; I remember Bab al-Sharji as a sprawling, noisy and bustling square, with its food stalls and secondhand record shops scattered around the busy bus depot and taxi ranks. But its name is a reminder of the expansion and transformation of this proud city over the years since its foundation in AD762 as the new seat of power of the mighty Abbasid empire. Indeed, no other city on Earth has had to put up with the levels of death and destruction that Baghdad has endured over the centuries. And yet, as the capital of one of the world’s great empires, this was the richest, proudest, most supercilious city on the planet for half a millennium.
+**Original essay: Jim Al-Khalili, *The Observer*, September 2010.** The memory of Bab al-Sharji that opened this archive post is Al-Khalili’s: he remembers its food stalls, secondhand record shops and busy bus depot.
 
-  
-[When Baghdad was centre of the scientific world](https://www.guardian.co.uk/books/2010/sep/26/baghdad-centre-of-scientific-world)
+## Archive note: From a Baghdad street to a city of translators
+
+Al-Khalili starts with a place he knew, whose name still evokes a city gate that no longer stands. From that small trace of the past he turns to Abbasid Baghdad, where court patronage helped scholars bring scientific and philosophical works into Arabic. The street scene gives the essay a way into that history without beginning with a list of rulers and dates. It is worth reading both parts together: the remembered neighborhood and the scholarly city behind it.
+
+[Read Jim Al-Khalili’s full essay](https://www.theguardian.com/books/2010/sep/26/baghdad-centre-of-scientific-world)
