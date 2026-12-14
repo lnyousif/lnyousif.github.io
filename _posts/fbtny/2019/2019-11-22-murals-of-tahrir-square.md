@@ -9,7 +9,17 @@ image:
   alt: From Baghdad To New York Blogs
 ---
 
-The tunnel under Tahrir Square has become a gallery. In one mural, the characters from *Money Heist* have the names of Iraqi cities where people joined the protests.
+An American reporter could have saved himself quite a few interviews in Baghdad by going down to the Saadoun Tunnel and reading the wall.
+
+> Look at us, Americans, this is all your fault.
+
+That’s one opinion. There are plenty more. We are Iraqis after all.
+
+Haydar Mohammed and some other medical students met in Tahrir Square and decided to paint the tunnel walls so people who were suspicious of the demonstrators could see for themselves what they wanted. In the meantime the tuk tuks were going back and forth through the same tunnel taking the wounded to the clinics.
+
+Go through the pictures and read the explanations. Look for the one based on *Money Heist*. The characters are named after Iraqi cities that joined the demonstrations. Baghdad is in red.
+
+Somebody really should give the people who stayed to photograph and explain all this as much credit as the people who painted it.
 
 [Read the walls of Tahrir Square](https://baghdadtahrirart.net/projects/murals/) — Baghdad Tahrir Art
 
