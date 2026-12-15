@@ -19,4 +19,4 @@ The officials said that the Justice Department’s fraud section opened the inqu
 The inquiry is the latest fallout from the shooting in Nisour Square in Baghdad, which left 17 Iraqis dead and stoked bitter resentment against the United States.
 
   
-[U.S. Examines Whether Blackwater Tried Bribery](https://www.nytimes.com/2010/02/01/world/middleeast/01blackwater.html?sudsredirect=true)
+[U.S. Examines Whether Blackwater Tried Bribery](https://www.nytimes.com/2010/02/01/world/middleeast/01blackwater.html?sudsredirect=true) · [New York Times archive](https://archive.nytimes.com/www.nytimes.com/2010/02/01/world/middleeast/01blackwater.html)

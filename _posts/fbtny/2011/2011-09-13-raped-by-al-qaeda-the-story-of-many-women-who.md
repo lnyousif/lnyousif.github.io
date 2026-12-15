@@ -15,4 +15,4 @@ Source CNN:
 
 CNN’s Arwa Damon reports women were often raped by al Qaeda members and forced into marriage in areas they controlled.
 
-[https://edition.cnn.com/video/#/video/world/2011/09/12/damon-rape-al-qaeda.cnn?iref=allsearch](https://edition.cnn.com/video/#/video/world/2011/09/12/damon-rape-al-qaeda.cnn?iref=allsearch)
+[Watch Arwa Damon’s report on CNN](https://www.cnn.com/videos/world/2011/09/12/damon-rape-al-qaeda.cnn)

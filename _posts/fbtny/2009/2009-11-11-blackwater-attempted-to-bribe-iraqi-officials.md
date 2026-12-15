@@ -9,4 +9,4 @@ image:
   alt: From Baghdad To New York Blogs
 ---
 
-[Blackwater Attempted to Bribe Iraqi Officials](https://www.thenation.com/article/blackwater-attempted-bribe-iraqi-officials/)
+[Blackwater Attempted to Bribe Iraqi Officials](https://www.thenation.com/article/archive/blackwater-attempted-bribe-iraqi-officials/)

@@ -12,7 +12,7 @@ image:
 Looking back at Iraq and all the mess that we went through, its very hard to take sides or be objective and academic about this because in every level you can have 2 opposing views that make sense.  
 
   
-[Read Tim Arango’s original report in *The New York Times*](https://www.nytimes.com/2010/06/30/world/middleeast/30iraq.html) · [Read the same report in the Brussels Tribunal’s source collection (PDF, pp. 50 onward)](https://citeseerx.ist.psu.edu/document?doi=4a0a6fc17477ba285cb5cf8c7ce98d4c802ff70b&repid=rep1&type=pdf#page=50)
+[Read Tim Arango’s original report in *The New York Times*](https://www.nytimes.com/2010/06/30/world/middleeast/30iraq.html) · [New York Times archive](https://archive.nytimes.com/www.nytimes.com/2010/06/30/world/middleeast/30iraq.html)
 
 ## What the history books left out
 

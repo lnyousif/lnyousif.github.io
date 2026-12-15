@@ -11,11 +11,11 @@ image:
 
 In a significant blow to the Justice Department, a federal judge on Thursday threw out the indictment of five former Blackwater security guards over a shooting in Baghdad in 2007 that left 17 Iraqis dead and about 20 wounded  
 
-[https://www.nytimes.com/2010/01/01/us/01blackwater.html](https://www.nytimes.com/2010/01/01/us/01blackwater.html)
+[Charges Against Blackwater Guards Dismissed in Iraq Killings](https://www.nytimes.com/2010/01/01/us/01blackwater.html) · [New York Times archive](https://archive.nytimes.com/www.nytimes.com/2010/01/01/us/01blackwater.html)
 
 We ask all people who use Social Media (Facebook, Twitter and etc.) to post on their profile the followingOn Twitter"Justice for the innocent Iraqis who got killed by the hands of trigger happy  Blackwater  employees, #JUSTICE #IIRAQ #BETTERIRAQ" On Facebook, please copy and paste this as your Status"Justice for the innocent Iraqis who got killed by the hands of trigger happy  Blackwater  employees
 
-[https://BetterIraq.com](https://betteriraq.com/)
+[Better Iraq (2010 snapshot)](https://web.archive.org/web/20100615053228/http://betteriraq.com:80/?)
 
 “  we created an event on Better Iraq Page, please join the cause here, select that you are attending as a way toi sign the petetion
 

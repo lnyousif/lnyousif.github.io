@@ -10,4 +10,4 @@ image:
 
 ---
 
-[Exclusive: U.S. Military Concludes No Saddam Link to Al Qaeda](https://blogs.abcnews.com/rapidreport/2008/03/exclusive-us-mi.html)
+[Exclusive: U.S. Military Concludes No Saddam Link to Al Qaeda (archived)](https://web.archive.org/web/20170411023528/http://blogs.abcnews.com/rapidreport/2008/03/exclusive-us-mi.html)

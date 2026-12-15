@@ -12,7 +12,7 @@ image:
 Abject poverty across Iraq is fuelling an illegal trade in human organs.Hundreds of people are believed to have sold kidneys and other organs through dealers in the capital, Baghdad, over the last year.Karim Hussein made the long journey from Amara, a province in the south of Iraq, to Baghdad because he was desperate for the $3,000 he would get from the sale of a kidney there.  
 
   
-[Poverty drives Iraq organ trade](https://english.aljazeera.net/news/middleeast/2009/07/200972052636416787.html)
+[Poverty drives Iraq organ trade](https://www.aljazeera.com/news/2009/7/20/poverty-drives-iraq-organ-trade)
 
 ## Poverty and the cost of selling a kidney
 

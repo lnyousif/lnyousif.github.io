@@ -219,7 +219,7 @@ article:has(.ly-home--page) > .dynamic-title { display: none; }
   border-radius: var(--lyt-radius);
   overflow: hidden;
 }
-.ly-proj a {
+.ly-proj a, .ly-proj .ly-private-project {
   background: var(--lyt-surface);
   padding: 1.4rem;
   text-decoration: none;

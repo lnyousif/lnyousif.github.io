@@ -41,7 +41,7 @@ Processing your inbox list is explained clearly using the below diagram
 What is Trello?
 ---------------
 
-As described on their website its “A Trello board is a list of lists, filled with cards, used by you and your team. It’s a lot more than that, though. Trello has everything you need to organize projects of any size.”. This is there tour[https://trello.com/tour](https://href.li/?https://trello.com/tour) but basically, you can create boards like
+As described on their website its “A Trello board is a list of lists, filled with cards, used by you and your team. It’s a lot more than that, though. Trello has everything you need to organize projects of any size.”. Here is the [Trello tour](https://trello.com/tour) but basically, you can create boards like
 
 *   Personal board
 *   Business board.
@@ -60,11 +60,11 @@ Sample lists
 4.  Done.
 5.  Etc.
 
-Trello allows flexibility around your ideas and how you execute them. There are unlimited ways to get your board designed and used. Take a look at their [Inspiration](https://href.li/?https://trello.com/inspiration) page it is actually very inspiring. These implementations are amazingly helpful.
+Trello allows flexibility around your ideas and how you execute them. There are unlimited ways to get your board designed and used. Take a look at their [Inspiration](https://trello.com/templates) page it is actually very inspiring. These implementations are amazingly helpful.
 
 Current GTD Trello Implementation does not go well with the flexibility of the app. The implementation is as follows:
 
-*   Based on GTD execution per board [https://joshuaearl.com/rocking-gtd-with-trello/](https://joshuaearl.com/rocking-gtd-with-trello/)structure. Which move cards around board to achieve goals. Its good but force us to move cards from the Board they belong to a GTD specific board from my perspective is less than optimal.  
+*   Based on [Joshua Earl’s “Rocking GTD with Trello” (archived)](https://web.archive.org/web/20161105061839/https://joshuaearl.com/rocking-gtd-with-trello/), which moves cards around the board to achieve goals. Its good but force us to move cards from the Board they belong to a GTD specific board from my perspective is less than optimal.
     
 *   The other way [https://gsferreira.com/archive/2014/09/how-to-implement-getting-things-done-with-trello/](https://gsferreira.com/archive/2014/09/how-to-implement-getting-things-done-with-trello/) rely on single board GTD List formatting which limits the flexibility that Trello offers    
     
@@ -81,7 +81,7 @@ You can see I added few more labels that are not related to GTD approach, I will
 Boards & Lists
 --------------
 
-Feel free to use any board you want with any structure that fit what you are trying to achieve. Pick any [https://trello.com/inspiration](https://href.li/?https://trello.com/inspiration) or your own ideas of organizing your board. Just make sure that the labels defined on the board is like the above list.
+Feel free to use any board you want with any structure that fit what you are trying to achieve. Pick any [Trello template](https://trello.com/templates) or your own ideas of organizing your board. Just make sure that the labels defined on the board is like the above list.
 
 How to handle the inbox list required in GTD?
 ---------------------------------------------

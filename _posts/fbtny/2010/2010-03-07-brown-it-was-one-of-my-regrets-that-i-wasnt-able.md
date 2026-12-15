@@ -13,4 +13,4 @@ Regrets..! Is that it.? total lack of planning for post war period costs the liv
 
   
 
-[https://news.yahoo.com/s/ap/20100305/ap\_on\_re\_eu/eu\_britain\_iraq](https://news.yahoo.com/s/ap/20100305/ap_on_re_eu/eu_britain_iraq)
+[Brown blames US over Iraq reconstruction errors (AP, archived)](https://web.archive.org/web/20100308064115/http://news.yahoo.com:80/s/ap/20100305/ap_on_re_eu/eu_britain_iraq)

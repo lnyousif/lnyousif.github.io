@@ -38,4 +38,4 @@ of antiques is pretty much swayed by those who have a narrow minded
 approach, the article title unfairly says "Iraq erases Jewish identity  
 of Prophet Ezekiel from tomb”
 
-[https://www.jpost.com/servlet/Satellite?cid=1263147896786&pagename=JPost/JPArticle/ShowFull](https://www.jpost.com/servlet/Satellite?cid=1263147896786&pagename=JPost/JPArticle/ShowFull)
+[Read the original Jerusalem Post article (archived)](https://web.archive.org/web/20100119015551/http://www.jpost.com:80/servlet/Satellite?cid=1263147896786&pagename=JPost/JPArticle/ShowFull)

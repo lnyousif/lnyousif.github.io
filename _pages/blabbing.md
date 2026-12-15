@@ -22,10 +22,10 @@ The OG blog. It kicked off ages ago as a collection of quotes and laughs, but ha
       <span class="ly-lbl">Projects</span>
     </div>
     <div class="ly-proj">
-      <a href="https://github.com/lnyousif/earn-deal" target="_blank" rel="noopener noreferrer">
+      <div class="ly-private-project">
         <div class="ly-pn">earn-deal</div>
-        <div class="ly-pd">Surfacing earning opportunities and deal flows. <span class="ly-arrow">↗</span></div>
-      </a>
+        <div class="ly-pd">Surfacing earning opportunities and deal flows. <em>Private repository.</em></div>
+      </div>
       <a href="https://github.com/lnyousif/dotfiles" target="_blank" rel="noopener noreferrer">
         <div class="ly-pn">dotfiles</div>
         <div class="ly-pd">Chezmoi-managed dotfiles &amp; bootstrap scripts for a consistent setup. <span class="ly-arrow">↗</span></div>
