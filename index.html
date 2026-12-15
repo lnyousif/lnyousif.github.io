@@ -1,77 +1,108 @@
 ---
 layout: base
 title: Laith Yousif — writer, engineer, and stand-up comic
-description: Laith Yousif is a Baghdad-born writer, engineer, stand-up comic, and author of Baghdad to Brooklyn.
-image: /assets/img/book-cover.jpg
+description: Read Baghdad to Brooklyn, watch Laith Yousif on Talk World Radio and explore stories of Iraqi art, music and museums.
+image: /assets/previews/author.jpg
 ---
-<div class="journal-home">
-  <div class="journal-hero">
+<link rel="stylesheet" href="{{ '/assets/css/front-page.css' | relative_url }}">
+<div class="journal-home front">
+  <header class="front-lead">
     <div>
-      <p class="journal-label">Baghdad-born · Brooklyn-based</p>
-      <h1>Writer, engineer,<br>and stand-up comic.</h1>
-      <p class="journal-lede">I write about Iraq, starting over in New York, and the things I’ve learned along the way.</p>
-      <a class="journal-action" href="{{ '/posts/' | relative_url }}">Explore the writing &rarr;</a>
-    </div>
-    <section class="journal-book" aria-labelledby="journal-book-title">
-      <img src="{{ '/assets/img/book-cover.jpg' | relative_url }}" alt="Cover of Baghdad to Brooklyn" width="400" height="600" fetchpriority="high">
-      <div>
-        <p class="journal-label">The memoir</p>
-        <h2 id="journal-book-title"><a href="{{ '/pages/baghdad-to-brooklyn/' | relative_url }}">Baghdad to Brooklyn</a></h2>
-        <p class="journal-book-subtitle">An Ordinary Journey Through Extraordinary Times</p>
+      <p class="journal-label">A memoir by Laith Yousif</p>
+      <h1><a href="{{ '/pages/baghdad-to-brooklyn/' | relative_url }}">Baghdad<br><i>to</i> Brooklyn</a></h1>
+      <p class="front-sub">An Ordinary Journey Through Extraordinary Times</p>
+      <p class="front-hook">I left Baghdad to get away from buildings getting blown up. I moved to New York. My first job was in the World Trade Center. Then 9/11 happened.</p>
+      <div class="front-actions">
+        <a href="{{ '/buy/' | relative_url }}">Find the book &rarr;</a>
         <a href="{{ '/excerpt/' | relative_url }}">Read an excerpt</a>
-        <a class="journal-action" href="{{ '/buy/' | relative_url }}">Find the book &rarr;</a>
       </div>
-      {% include book-bestseller.html %}
-    </section>
+    </div>
+    <a class="front-cover" href="{{ '/pages/baghdad-to-brooklyn/' | relative_url }}">
+      <img src="{{ '/assets/img/book-cover.jpg' | relative_url }}" alt="About Baghdad to Brooklyn" width="400" height="600" fetchpriority="high">
+    </a>
+  </header>
+  <div class="front-notes">
+    {% include book-bestseller.html %}
+    <a href="https://www.kirkusreviews.com/book-reviews/laith-yousif/baghdad-to-brooklyn/"><strong>“Get It”</strong> &nbsp; Kirkus Reviews</a>
   </div>
 
+  <section class="front-interview" aria-label="Latest interview">
+    <a href="{{ '/media/' | relative_url }}#talk-world-radio">
+      <svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true">
+        <circle cx="29" cy="29" r="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M23 18 41 29 23 40Z" fill="currentColor"/>
+      </svg>
+      <div>
+        <p class="journal-label">Latest interview <span>Talk World Radio</span></p>
+        <h2>Talking <i>Baghdad to Brooklyn</i> with David Swanson</h2>
+        <p>Watch the interview &rarr; <span>29 min · <time datetime="2026-11-16">16 Nov 2026</time></span></p>
+      </div>
+    </a>
+  </section>
+
+  {% assign picks = 'gilgamesh-back-on-display-in-baghdad,oud-and-poetry-in-mosul,baghdad-modern-art-group-in-abu-dhabi' | split: ',' %}
+  <section class="front-iraq" aria-labelledby="iraq-title">
+    <p class="journal-label">Featured Iraq stories</p>
+    <h2 id="iraq-title"><a href="{{ '/pages/fbtny/' | relative_url }}">From Baghdad to New York</a></h2>
+    <figure>
+      <img src="{{ '/assets/laith/images/baghdad-tigris.jpg' | relative_url }}" alt="The Tigris and the Baghdad riverfront seen from Al Shohada Bridge" width="960" height="540" loading="lazy">
+      <figcaption><a href="https://commons.wikimedia.org/wiki/File:Tigris_river_from_Al_Shohada%27_bridge.jpg">Samir Al-Ibrahem</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · resized</figcaption>
+    </figure>
+    <ul role="list">
+      {% for slug in picks %}
+        {% assign post = site.posts | where: "slug", slug | first %}
+        {% assign story = site.data.iraq_timeline[slug] %}
+        {% if post and story %}
+          <li>
+            <div class="front-date"><strong>{{ story.topic | escape }}</strong><time datetime="{{ post.date | date: '%F' }}">{{ post.date | date: '%-d %b %Y' }}</time></div>
+            <div>
+              <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+              <p>{{ story.note | escape }}</p>
+            </div>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+    <div class="front-links">
+      <a href="{{ '/categories/iraq-blog/' | relative_url }}">All Iraq stories &rarr;</a>
+      <a href="{{ '/iraq-timeline/' | relative_url }}">Explore the timeline &rarr;</a>
+    </div>
+  </section>
+
   <section class="journal-home-section">
-    <h2 class="journal-label">From the journal</h2>
+    <h2 class="journal-label">More from the journal</h2>
+    <p>I’m Laith Yousif, a Baghdad-born writer, engineer and stand-up comic based in Brooklyn. Some days the code gets more laughs than I do.</p>
     <ul class="journal-new-writing">
-      {% for post in site.posts limit: 3 %}
+      {% assign shown = 0 %}
+      {% for post in site.posts %}
+        {% if picks contains post.slug %}{% continue %}{% endif %}
         <li>
           <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %d, %Y' }}</time>
           <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
         </li>
+        {% assign shown = shown | plus: 1 %}
+        {% if shown == 3 %}{% break %}{% endif %}
       {% endfor %}
     </ul>
-  </section>
-
-  <section class="journal-home-section" aria-labelledby="journal-topics-title">
-    <h2 id="journal-topics-title" class="journal-label">Explore by topic</h2>
-    <div class="journal-topics-grid">
-      <article>
-        <figure>
-          <img src="{{ '/assets/laith/images/baghdad-tigris.jpg' | relative_url }}" alt="The Tigris and the Baghdad riverfront seen from Al Shohada Bridge" width="960" height="540" loading="lazy">
-          <figcaption><a href="https://commons.wikimedia.org/wiki/File:Tigris_river_from_Al_Shohada%27_bridge.jpg">Samir Al-Ibrahem</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · resized</figcaption>
-        </figure>
-        <h3><a href="{{ '/pages/fbtny/' | relative_url }}">From Baghdad to New York</a></h3>
-        <p>Dispatches and reading from the Iraq archive.</p>
-      </article>
-      <article>
-        <figure>
-          <img src="{{ '/assets/laith/images/standup-microphone.jpg' | relative_url }}" alt="A microphone on a stand in a brightly lit event space" width="960" height="540" loading="lazy">
-          <figcaption><a href="https://commons.wikimedia.org/wiki/File:A_microphone_stands_ready_on_a_stand,_awaiting_use_during_an_evening_event.jpg">Shixart1985</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · cropped</figcaption>
-        </figure>
-        <h3><a href="{{ '/tags/comedy/' | relative_url }}">Stand-up &amp; comedy</a></h3>
-        <p>Sets and stories from the stage.</p>
-      </article>
-      <article class="journal-type-card">
-        <figure aria-hidden="true"><span>&lt;/&gt;</span></figure>
-        <h3><a href="{{ '/pages/blabbing/' | relative_url }}">Tech &amp; tinkering</a></h3>
-        <p>Engineering notes and projects built in public.</p>
-      </article>
+    <div class="front-links">
+      <a href="{{ '/posts/' | relative_url }}">Writing archive</a>
+      <a href="{{ '/tags/comedy/' | relative_url }}">Stand-up &amp; comedy</a>
+      <a href="{{ '/pages/blabbing/' | relative_url }}">Tech &amp; projects</a>
+      <a href="{{ '/categories/shahrazad/' | relative_url }}">Arabic poetry</a>
     </div>
   </section>
 
-  <section class="journal-home-section journal-book-links">
-    <h2 class="journal-label">Baghdad to Brooklyn</h2>
-    <p><a href="https://www.kirkusreviews.com/book-reviews/laith-yousif/baghdad-to-brooklyn/">Read the Kirkus review</a></p>
-    <nav aria-label="Cities in the memoir">
+  <section class="journal-home-section">
+    <h2 class="journal-label">The three cities of the memoir</h2>
+    <nav class="front-links" aria-label="Cities in the memoir">
       <a href="{{ '/baghdad/' | relative_url }}">Baghdad</a>
       <a href="{{ '/dubai/' | relative_url }}">Dubai</a>
       <a href="{{ '/new-york/' | relative_url }}">New York</a>
     </nav>
-    <a href="{{ '/press/' | relative_url }}">Press kit &amp; speaking enquiries &rarr;</a>
+    <div class="front-links">
+      <a href="{{ '/about/' | relative_url }}">About Laith</a>
+      <a href="{{ '/media/' | relative_url }}">Media &amp; appearances</a>
+      <a href="{{ '/press/' | relative_url }}">Press kit &amp; speaking enquiries</a>
+    </div>
   </section>
 </div>

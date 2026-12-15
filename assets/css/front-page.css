@@ -1,0 +1,88 @@
+.front { color: var(--journal-ink); }
+.front-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 33%;
+  gap: 6%;
+  align-items: center;
+  border-top: 3px solid var(--journal-rust);
+  padding: 1.6rem 0;
+}
+.front h1, .front h2, .front h3 { font-family: var(--journal-serif); margin: 0; }
+.front h1 { font-size: clamp(2.6rem, 5.2vw, 3.7rem); letter-spacing: -.045em; line-height: 1; }
+.front h1 i { color: var(--journal-rust); }
+#_main .front :is(h1 a, h2 a, .front-cover, .front-interview > a) {
+  text-decoration: none;
+  color: inherit;
+  border: 0;
+}
+.front-sub { font: italic 1.05rem/1.35 var(--journal-serif); color: var(--journal-quiet); margin: .8rem 0; }
+.front-hook { font: 1rem/1.5 var(--journal-sans); margin: 1rem 0; }
+.front-cover img { width: 100%; height: auto; display: block; box-shadow: 0 16px 24px -11px #081b3266; }
+.front-actions, .front-links, .front-notes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem 1rem;
+  font: 600 .9rem/1.5 var(--journal-sans);
+}
+#_main .front-actions a:first-child {
+  background: var(--journal-ink);
+  color: var(--journal-paper);
+  padding: .7rem .95rem;
+  border-radius: .35rem;
+  text-decoration: none;
+  border: none;
+}
+#_main .front-actions a:first-child:hover { background: var(--journal-rust); }
+.front-notes { justify-content: space-between; padding: .8rem 0; border-top: 1px solid var(--journal-line); }
+.front-notes .ly-bestseller { flex-wrap: nowrap; border: 0; padding: 0; margin: 0; gap: .55rem; }
+.front-notes .ly-bestseller__seal { width: 4.1rem; }
+.front-notes .ly-bestseller__text { flex: auto; font-size: .85rem; }
+.front-notes .ly-bestseller__text strong { margin: 0; }
+.front-notes .ly-bestseller__text span { display: none; }
+.front-interview { margin: .5rem 0 2.4rem; color: white; }
+.front-interview > a {
+  background: #163549;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1.35rem;
+}
+.front-interview svg, .front-interview .journal-label { color: #ffc698; }
+.front-interview .journal-label { margin: 0 0 .45rem; }
+.front-interview h2 { font-size: 1.45rem; line-height: 1.2; color: white; }
+.front-interview p:last-child { margin: .6rem 0 0; color: #e5f2fa; font: 500 .87rem/1.5 var(--journal-sans); }
+.front-interview span { white-space: nowrap; }
+.front-interview span::before { content: " · "; margin: 0 .3rem; }
+.front-interview h2, .front-iraq h2, .front-sub { text-wrap: balance; }
+.front-interview > a:hover { background: #204961; }
+.front-iraq h2 { font-size: clamp(1.75rem, 4vw, 2.3rem); letter-spacing: -.035em; line-height: 1.1; }
+.front-iraq figure { margin: 1rem 0 0; }
+.front-iraq img { width: 100%; height: auto; aspect-ratio: 3.6; object-fit: cover; display: block; }
+.front-iraq figcaption { text-align: right; font-size: .73rem; color: var(--journal-quiet); margin-top: .25rem; }
+.front-iraq ul { list-style: none; padding: 0; margin: 0; }
+.front-iraq li { display: grid; grid-template-columns: 6.7rem 1fr; gap: 1rem; padding: 1.2rem 0; border-bottom: 1px solid var(--journal-line); }
+.front-date { font: 500 .83rem/1.6 var(--journal-sans); color: var(--journal-quiet); }
+.front-date strong { display: block; color: var(--journal-rust); }
+.front-iraq h3 { font-size: 1.35rem; line-height: 1.2; }
+.front-iraq li p { margin: .45rem 0 0; color: var(--journal-quiet); }
+.front-links { margin-top: 1rem; }
+@media (max-width: 42rem) {
+  .front-lead { grid-template-columns: minmax(0,1fr) 32%; gap: .7rem; padding-block: 1.1rem; }
+  .front-lead > div { display: contents; }
+  .front-lead .journal-label { margin: 0; font-size: .68rem; }
+  .front-sub { margin: 0; font-size: .92rem; }
+  .front-hook, .front-actions { grid-column: 1 / -1; margin: 0; }
+  .front-cover { grid-column: 2; grid-row: 1 / 4; width: 100%; max-width: 9rem; margin: auto; }
+  .front h1 { font-size: clamp(1.85rem, 8vw, 3rem); }
+  .front-notes, .front-actions { justify-content: center; }
+  .front-interview > a { gap: .8rem; padding: 1rem; }
+  .front-interview span { display: block; }
+  .front-interview span::before { content: none; }
+  .front-interview svg { width: 36px; height: 36px; }
+  .front-interview h2 { font-size: 1.22rem; }
+  .front-iraq img { aspect-ratio: 2; }
+  .front-iraq li { grid-template-columns: 1fr; gap: .4rem; }
+  .front-date strong { display: inline; margin-right: .75rem; }
+}
