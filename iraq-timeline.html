@@ -1,0 +1,41 @@
+---
+layout: page
+title: Iraq through the years
+description: Browse stories of Iraqi art, music, museums and daily life from Laith Yousif’s From Baghdad To New York archive.
+hide_description: true
+permalink: /iraq-timeline/
+---
+<div class="iraq-time">
+  <p class="it-label"><a href="{{ '/pages/fbtny/' | relative_url }}">From Baghdad To New York</a> &nbsp; / &nbsp; 2002–2026</p>
+  <p class="it-intro">What does a radio station do when it wants to show you a painting? Start with <a href="{{ '/posts/return-to-mosul-museum/' | relative_url }}">Mosul in 2019</a>. Two years later, the same people <a href="{{ '/posts/art-and-soul-of-mosul/' | relative_url }}">brought the exhibition to your living room</a>.</p>
+  <div class="it-tools" hidden>
+    <div role="group" aria-label="Filter stories by subject">
+      {% assign topics = "All stories|Art|Music|Museums|Life & letters" | split: "|" %}
+      {% for topic in topics %}
+        <button type="button" aria-pressed="{{ forloop.first }}">{{ topic | escape }}</button>
+      {% endfor %}
+    </div>
+    <div class="it-options">
+      <span role="status"></span>
+      <select aria-label="Jump to year"><option value="">Jump to year</option></select>
+      <select aria-label="Story order"><option value="desc">Newest first</option><option value="asc">Oldest first</option></select>
+    </div>
+  </div>
+  <ol class="it-list" role="list">
+    {% for post in site.categories.iraq-blog %}
+      {% assign story = site.data.iraq_timeline[post.slug] %}
+      {% if story %}
+        <li data-topic="{{ story.topic | escape }}" data-year="{{ post.date | date: '%Y' }}">
+          <time datetime="{{ post.date | date: '%F' }}">{{ post.date | date: '%Y' }}</time>
+          <div>
+            <span class="it-label">{{ post.date | date: '%-d %b' }} &nbsp; · &nbsp; {{ story.topic | escape }}</span>
+            <h2><a href="{{ post.url | relative_url }}">{{ story.title | escape }}</a></h2>
+            <p>{{ story.note | escape }}</p>
+          </div>
+        </li>
+      {% endif %}
+    {% endfor %}
+  </ol>
+  <a href="{{ '/categories/iraq-blog/' | relative_url }}">Browse every post in the Iraq archive →</a>
+</div>
+<script src="{{ '/assets/js/iraq-timeline.js' | relative_url }}" defer></script>

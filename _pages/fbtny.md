@@ -10,6 +10,8 @@ A blog I started in 2002 as the drums of war against Iraq began to beat. The new
 
 I insisted on picking stories that resonated with how Iraqis felt at that time. Over the years, I kept adding more information. Even after shutting down my old domain name, FromBaghdadToNewYork.com, I kept the content to preserve the work I had done.
 
+**[Explore Iraq through the years, 2002–2026 →](/iraq-timeline/)**
+
 ## Start with a story
 
 - **[A library tries to stay open](/posts/diary-of-saad-eskander-director-of-the-iraq/).** Read the director’s diary of keeping a national collection and its staff going in Baghdad.

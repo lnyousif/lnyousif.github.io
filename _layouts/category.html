@@ -1,4 +1,7 @@
 ---
 layout: page
 ---
+{% if page.title == "iraq-blog" %}
+  <p><a href="{{ '/iraq-timeline/' | relative_url }}">Explore the Iraq timeline, 2002–2026 →</a></p>
+{% endif %}
 {% include journal-taxonomy-posts.html %}
