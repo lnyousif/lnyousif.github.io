@@ -96,6 +96,19 @@ image: /assets/img/book-cover.jpg
     </a>
   </section>
 
+  <section class="ly-section" id="interview">
+    <div class="ly-section__head">
+      <h2>On the air</h2>
+      <span class="ly-lbl">Watch</span>
+    </div>
+    <a class="ly-teaser" href="{{ '/media/' | relative_url }}#talk-world-radio">
+      <span class="ly-teaser__title">Talk World Radio with David Swanson</span>
+      <span class="ly-teaser__meta">16 November 2026 &middot; 29 min</span>
+      <p>David invited me to talk about <i>Baghdad to Brooklyn</i>. If you’re wondering what the author sounds like, here’s your chance before you commit to reading the whole book in his voice.</p>
+      <span class="ly-teaser__go">Watch the interview &rarr;</span>
+    </a>
+  </section>
+
   <section class="ly-section">
     <div class="ly-section__head">
       <h2>The details</h2>
