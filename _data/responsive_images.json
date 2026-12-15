@@ -1,0 +1,98 @@
+{
+  "/assets/img/book-cover.jpg": {
+    "width": 907,
+    "height": 1360,
+    "sizes": "(max-width: 672px) 150px, 270px",
+    "srcset": "/assets/responsive/book-cover-320.webp 320w, /assets/responsive/book-cover-640.webp 640w"
+  },
+  "/assets/img/amazon-bestseller-gold.png": {
+    "width": 364,
+    "height": 229,
+    "sizes": "85px",
+    "srcset": "/assets/responsive/amazon-bestseller-gold-180.webp 180w"
+  },
+  "/assets/img/avatar.png": {
+    "width": 800,
+    "height": 1276,
+    "sizes": "250px",
+    "srcset": "/assets/responsive/avatar-520.webp 520w"
+  },
+  "/assets/laith/images/baghdad-tigris.jpg": {
+    "width": 960,
+    "height": 540,
+    "sizes": "(max-width: 768px) 100vw, 800px",
+    "srcset": "/assets/responsive/baghdad-tigris-480.webp 480w, /assets/responsive/baghdad-tigris-800.webp 800w, /assets/responsive/baghdad-tigris-960.webp 960w"
+  },
+  "/assets/laith/images/from-baghdad-to-new-york.jpg": {
+    "width": 1200,
+    "height": 632,
+    "sizes": "(max-width: 864px) 100vw, 864px",
+    "srcset": "/assets/responsive/from-baghdad-to-new-york-480.webp 480w, /assets/responsive/from-baghdad-to-new-york-800.webp 800w, /assets/responsive/from-baghdad-to-new-york-1200.webp 1200w"
+  },
+  "/assets/laith/images/standup-microphone.jpg": {
+    "width": 960,
+    "height": 540,
+    "sizes": "(max-width: 672px) 100vw, 360px",
+    "srcset": "/assets/responsive/standup-microphone-480.webp 480w, /assets/responsive/standup-microphone-960.webp 960w"
+  },
+  "/assets/laith/posts/2010/images/tumblr_inline_ntpzjcR8ha1sa3coh_540.png": {
+    "width": 500,
+    "height": 374,
+    "sizes": "(max-width: 768px) 100vw, 768px",
+    "srcset": "/assets/responsive/tumblr_inline_ntpzjcR8ha1sa3coh_540-500.webp 500w"
+  },
+  "/assets/laith/posts/2012/images/tumblr_inline_ntq1lgX53m1sa3coh_540.png": {
+    "width": 540,
+    "height": 243,
+    "sizes": "(max-width: 768px) 100vw, 768px",
+    "srcset": "/assets/responsive/tumblr_inline_ntq1lgX53m1sa3coh_540-540.webp 540w"
+  },
+  "/assets/laith/posts/2012/images/tumblr_inline_ntq1m4RP6d1sa3coh_540.png": {
+    "width": 540,
+    "height": 254,
+    "sizes": "(max-width: 768px) 100vw, 768px",
+    "srcset": "/assets/responsive/tumblr_inline_ntq1m4RP6d1sa3coh_540-540.webp 540w"
+  },
+  "/assets/laith/posts/2013/images/tumblr_ntq0oufq4i1uelmamo1_1280.jpg": {
+    "width": 1248,
+    "height": 617,
+    "sizes": "(max-width: 768px) 100vw, 768px",
+    "srcset": "/assets/responsive/tumblr_ntq0oufq4i1uelmamo1_1280-1248.webp 1248w"
+  },
+  "/assets/laith/posts/2015/images/tumblr_ntytkvi6lz1uelmamo1_1280.jpg": {
+    "width": 960,
+    "height": 637,
+    "sizes": "(max-width: 768px) 100vw, 768px",
+    "srcset": "/assets/responsive/tumblr_ntytkvi6lz1uelmamo1_1280-480.webp 480w, /assets/responsive/tumblr_ntytkvi6lz1uelmamo1_1280-960.webp 960w"
+  },
+  "/assets/laith/posts/2015/images/tumblr_ntytkvi6lz1uelmamo3_1280.jpg": {
+    "width": 960,
+    "height": 637,
+    "sizes": "(max-width: 768px) 100vw, 768px",
+    "srcset": "/assets/responsive/tumblr_ntytkvi6lz1uelmamo3_1280-480.webp 480w, /assets/responsive/tumblr_ntytkvi6lz1uelmamo3_1280-960.webp 960w"
+  },
+  "/assets/laith/posts/2015/images/tumblr_ntytkvi6lz1uelmamo4_1280.jpg": {
+    "width": 960,
+    "height": 637,
+    "sizes": "(max-width: 768px) 100vw, 768px",
+    "srcset": "/assets/responsive/tumblr_ntytkvi6lz1uelmamo4_1280-480.webp 480w, /assets/responsive/tumblr_ntytkvi6lz1uelmamo4_1280-960.webp 960w"
+  },
+  "/assets/laith/posts/2015/images/tumblr_nu0p17quvm1uelmamo1_1280.jpg": {
+    "width": 999,
+    "height": 559,
+    "sizes": "(max-width: 768px) 100vw, 768px",
+    "srcset": "/assets/responsive/tumblr_nu0p17quvm1uelmamo1_1280-999.webp 999w"
+  },
+  "/assets/laith/posts/2016/images/tumblr_inline_o0lm25F7DC1sa3coh_540.png": {
+    "width": 540,
+    "height": 254,
+    "sizes": "(max-width: 768px) 100vw, 768px",
+    "srcset": "/assets/responsive/tumblr_inline_o0lm25F7DC1sa3coh_540-540.webp 540w"
+  },
+  "/assets/laith/posts/2016/images/tumblr_ocj560z5ym1uelmamo1_1280.png": {
+    "width": 1080,
+    "height": 881,
+    "sizes": "(max-width: 768px) 100vw, 768px",
+    "srcset": "/assets/responsive/tumblr_ocj560z5ym1uelmamo1_1280-1080.webp 1080w"
+  }
+}

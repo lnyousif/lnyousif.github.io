@@ -1,8 +1,30 @@
+{% capture video_preview %}
+<!doctype html>
+<html lang="en">
+<head>
+  <style>
+    * { margin: 0; }
+    a { display: grid; place-items: center; height: 100vh; background: #163549; color: white; }
+    a:focus-visible { outline: 4px solid white; outline-offset: -5px; }
+    img { width: 100%; height: 100%; object-fit: cover; position: absolute; }
+    svg { position: relative; filter: drop-shadow(0 2px 6px #0006); }
+    a:hover rect, a:focus rect { fill: #b12820; }
+  </style>
+</head>
+<body>
+  <a href="https://www.youtube-nocookie.com/embed/{{ include.id | escape }}?autoplay=1" aria-label="Play {{ include.title | default: 'Laith Yousif performing stand-up' | escape }}">
+    <img src="https://i.ytimg.com/vi/{{ include.id | escape }}/mqdefault.jpg" alt="">
+    <svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12" fill="#151515" fill-opacity=".9"/><path fill="white" d="M28 14L46 24L28 34Z"/></svg>
+  </a>
+</body>
+</html>
+{% endcapture %}
 <div class="journal-video">
   <iframe
     src="https://www.youtube-nocookie.com/embed/{{ include.id | escape }}"
     title="{{ include.title | default: 'Laith Yousif performing stand-up' | escape }}"
     loading="lazy"
+    srcdoc="{{ video_preview | strip_newlines | escape }}"
     allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowfullscreen
   ></iframe>
