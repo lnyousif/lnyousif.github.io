@@ -13,3 +13,7 @@ Many Iraqi Christians’ churches are destroyed or abandoned. The congregation i
 
   
 [Vicar: Dire Times For Iraq's Christians](https://www.cbsnews.com/stories/2007/11/29/60minutes/main3553612.shtml)
+
+## The interview in the CBS archive
+
+The [original 60 Minutes story](https://www.cbsnews.com/news/vicar-dire-times-for-iraqs-christians/) follows the Rev. Andrew White and a congregation in Baghdad. The visits to worshippers give the report its focus: what it meant to keep a church community together when people were leaving.

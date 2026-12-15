@@ -25,4 +25,6 @@ Years later Amir helped bring Hamid to the States. Now look at the lineup of the
 
 Their album has four tracks. Eighty-seven minutes. So much for “play me a couple of songs before I leave.”
 
+[Listen to Hamid Al-Saadi with Safaafir: “Habibi Rah” (4:26 single edit)](https://hamidalsaadi.bandcamp.com/track/habibi-rah-single-edit-2).
+
 [Learning Iraqi maqam one phrase at a time](https://www.thenationalnews.com/arts-culture/music-stage/2025/07/27/i-am-the-last-link-hamid-al-saadis-fight-to-save-a-centuries-old-iraqi-musical-tradition/) — The National

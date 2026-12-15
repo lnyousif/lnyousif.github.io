@@ -14,3 +14,7 @@ This story is a repetition of what happened in Basrah in 1991 after the gulf war
 
   
 [BBC News - Disturbing story of Falluja's birth defects](https://news.bbc.co.uk/2/hi/middle_east/8548961.stm)
+
+## What the reporting could establish
+
+The BBC reported a pediatrician’s observations at Fallujah General Hospital alongside a different assessment from the government. The article itself says the question of cause was unresolved. A hospital’s case reports do not on their own give a population rate or identify the cause.

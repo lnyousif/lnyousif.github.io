@@ -13,3 +13,7 @@ A report that shed the light on situation of human rights in Iraq.The report say
 
   
 ["They Want Us Exterminated"](https://www.hrw.org/en/reports/2009/08/17/they-want-us-exterminated-0)
+
+## How the report was compiled
+
+Human Rights Watch’s report uses interviews to document threats and violence against people targeted over actual or perceived sexual orientation and gender expression. Its focus is what interviewees experienced and how authorities responded, not a comprehensive count.

@@ -13,3 +13,7 @@ Iraq refugee crises did not get the media attention because the media did not wa
 
   
 [Refugees Crises 2003 till now](https://www.aljazeera.com/blogs/middleeast/2015/09/iraq-war-root-europe-refugee-crisis-150908151855527.html)
+
+## Which displacement the article traces
+
+Al Jazeera’s 2015 piece follows displacement from Iraq after 2003 and places it alongside later movements across the region. It offers that sequence as an explanation for part of Europe’s refugee arrivals, not as a count of everyone arriving or a single cause.

@@ -13,3 +13,7 @@ BAGHDAD — Iraqi Christians are fleeing the northern city of Mosul after a new 
 
   
 [Iraqi Christians Face New Violence](https://baghdadbureau.blogs.nytimes.com/2008/10/15/iraqi-christians-face-new-violence/)
+
+## What happened to families who left
+
+A [UNHCR briefing from October 2008](https://www.unhcr.org/us/news/briefing-notes/christian-iraqis-displaced-mosul) documents displacement from Mosul in the same period as the Times report. It describes the agency’s initial picture of where families went and what assistance they needed. It is a separate source, not a copy of the Times article.

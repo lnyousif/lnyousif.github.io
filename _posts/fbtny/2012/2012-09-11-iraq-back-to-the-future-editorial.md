@@ -13,3 +13,7 @@ Is Nouri al-Maliki becoming [Iraq](https://www.guardian.co.uk/world/iraq "More f
 
   
 [Iraq: back to the future | Editorial](https://www.guardian.co.uk/commentisfree/2012/sep/10/iraq-nouri-al-maliki-editorial?newsfeed=true)
+
+## The Guardian’s editorial
+
+[Read the original Guardian editorial](https://www.theguardian.com/commentisfree/2012/sep/10/iraq-nouri-al-maliki-editorial). It is the paper’s argument about the direction of Maliki’s government in September 2012, not a news report.

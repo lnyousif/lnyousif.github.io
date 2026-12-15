@@ -9,7 +9,7 @@ image:
   alt: From Baghdad To New York Blogs
   
 ---
-![image](/assets/laith/posts/2010/images/tumblr_inline_ntpzjcR8ha1sa3coh_540.png)  
+![Sunlight breaking through dark clouds over a low skyline](/assets/laith/posts/2010/images/tumblr_inline_ntpzjcR8ha1sa3coh_540.png)
 [See Rob Wood’s photo gallery at Light Stalking](https://www.lightstalking.com/photos-of-iraq/)
 
 ## A gallery rather than a single assignment

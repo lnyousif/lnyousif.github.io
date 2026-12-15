@@ -13,3 +13,7 @@ Gone, for the most part, are nighttime curfews, religious extremists and prowlin
 
   
 [Secure Enough to Sin, Baghdad Revisits Old Ways](https://www.nytimes.com/2009/04/19/world/middleeast/19baghdad.html)
+
+## Baghdad after dark
+
+This excerpt describes the reopening of nightclubs and the cautious return of nightlife. For another contemporary view of ordinary life returning unevenly, see [Salam Pax’s first-person account in The Guardian](https://www.theguardian.com/world/2009/mar/23/baghdad-salam-pax). It is not the Times story.

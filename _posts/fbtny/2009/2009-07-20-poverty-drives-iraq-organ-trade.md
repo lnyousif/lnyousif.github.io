@@ -13,3 +13,7 @@ Abject poverty across Iraq is fuelling an illegal trade in human organs.Hundreds
 
   
 [Poverty drives Iraq organ trade](https://english.aljazeera.net/news/middleeast/2009/07/200972052636416787.html)
+
+## Poverty and the cost of selling a kidney
+
+Al Jazeera’s [original July 2009 report](https://www.aljazeera.com/news/2009/7/20/poverty-drives-iraq-organ-trade) follows people who considered or went through with selling a kidney. Its focus is on the pressure that poverty put on those decisions; it is not a current estimate of the trade.

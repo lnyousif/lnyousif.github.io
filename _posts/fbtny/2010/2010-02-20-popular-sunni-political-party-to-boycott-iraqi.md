@@ -14,3 +14,7 @@ I think its good news and bad news at the same time, Less diversity is bad in el
 
   
 [Popular Sunni political party to boycott Iraqi elections](https://www.washingtonpost.com/wp-dyn/content/article/2010/02/20/AR2010022000651.html?hpid=topnews)
+
+## A party boycott was not a voter boycott
+
+The Washington Post makes a useful distinction: the National Dialogue Front said it would pull out, but did not ask its supporters to stay home. That is narrower than saying that Sunni voters as a whole boycotted the election.

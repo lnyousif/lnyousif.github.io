@@ -17,3 +17,7 @@ I also remember the days when you would glance around the airport and your avera
 
   
 [Iraq: Leaving on a Jet Plane....](https://www.cnn.com/blogarchive/insidethemiddleeast.blogs.cnn.com/2010/11/30/iraq-leaving-on-a-jet-plane/)
+
+## What an airport display could show
+
+The [original CNN blog post](https://www.cnn.com/blogarchive/insidethemiddleeast.blogs.cnn.com/2010/11/30/iraq-leaving-on-a-jet-plane/) compares the departures board the writer saw in 2010 with the much more limited options they remembered. Laith’s reaction brings that difference back to what it felt like to leave. Neither passage is a current flight guide.
