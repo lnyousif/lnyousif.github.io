@@ -1,0 +1,37 @@
+.media-intro, .media-review {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 32%;
+  gap: 1.5rem;
+  align-items: center;
+}
+.appearances .media-intro h1 { font-size: clamp(2rem, 4.6vw, 3.6rem); }
+.media-intro p:last-child { margin: 1.2rem 0 0; }
+.appearances img { display: block; width: 100%; height: auto; }
+.media-intro img { aspect-ratio: 4/5; object-fit: cover; object-position: top; border-radius: 50% 50% 3px 3px; }
+.appearances nav {
+  margin: 1.7rem 0;
+  display: flex;
+  gap: 0 1.2rem;
+  flex-wrap: wrap;
+
+  border-block: 1px solid var(--journal-line);
+  font: 600 .92rem/1.4 var(--journal-sans);
+}
+.appearances nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.appearances section { scroll-margin-top: 6rem; margin-top: 2.4rem; }
+.appearances h2 { margin: 0; font: 600 1.9rem/1.2 var(--journal-serif); }
+.media-entry { padding: 1.4rem 0; border-bottom: 1px solid var(--journal-line); }
+.appearances .media-entry .kicker { margin: 0 0 .45rem; letter-spacing: .08em; }
+.appearances h3 { margin: 0; font: 600 1.28rem/1.35 var(--journal-serif); }
+.media-entry p:last-child, .appearances .journal-video { margin: .7rem 0 0; }
+.media-review { grid-template-columns: 20% minmax(0,1fr); }
+.media-cover { border: 0; }
+.appearances #booking { background: var(--journal-tint); padding: 1.5rem; overflow-wrap: anywhere; }
+@media(max-width: 48rem) {
+  .media-intro { display: block; }
+  .appearances nav { column-gap: 1.5rem; }
+  .media-intro img { display: none; }
+  .media-review { gap: .85rem; align-items: start; }
+  .appearances .media-intro h1 { font-size: clamp(2.2rem, 10vw, 3rem); }
+  .appearances #booking { padding: 1rem; }
+}

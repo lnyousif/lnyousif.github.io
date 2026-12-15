@@ -33,6 +33,7 @@ more_menu:
   - { title: Comedy, url: /tags/comedy/ }
   - { title: Tech & projects, url: /pages/blabbing/ }
   - { title: Categories, url: /categories/ }
+  - { title: Media & appearances, url: /media/ }
   - { title: Speaking & press, url: /press/ }
   - { title: About, url: /about/ }
   - { title: Search, url: /search/ }

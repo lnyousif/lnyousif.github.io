@@ -33,7 +33,7 @@ Laith is available for readings, panels, podcasts, and interviews about his memo
 
 ## Media Features and Advocacy
 
-Laith's story has been featured in numerous publications and media outlets:
+[Explore interviews, television appearances, film and stand-up →](/media/)
 
 - **Time Magazine** (2008) — [*Laith Yousif: Iraqi 9/11 Survivor*](https://time.com/archive/6942865/laith-yousif-iraqi-9-11-survivor/)
 - **Dissent Magazine** — *No Refuge Here: Iraqis Flee*
