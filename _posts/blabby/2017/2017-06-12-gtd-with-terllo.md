@@ -36,7 +36,7 @@ The other parameter that is included is the context of doing the task this is us
 
 Processing your inbox list is explained clearly using the below diagram
 
-![image](/assets/laith/posts/2/1.jpg)
+![Getting Things Done flowchart: process inbox items into actions, reference, calendar, or follow-up](/assets/laith/posts/2/1.jpg)
 
 What is Trello?
 ---------------
@@ -48,7 +48,7 @@ As described on their website its “A Trello board is a list of lists, filled w
 *   Travel board,
 *   Etc.  
 
-![image](/assets/laith/posts/2/2.jpg)
+![Colored Trello labels for next actions, projects, places, and available time](/assets/laith/posts/2/2.jpg)
 
 Each board get as many lists, add as many cards to any list. The card listed with a high priority on the top.  
 
@@ -74,7 +74,7 @@ Getting GTD done using Trello
 
 Instead of creating boards or lists that represent pillars of GTD  I decided to go with Labels. You have all the flexibility of Trello untacked. Each board should have the following Labels.
 
-![image](/assets/laith/posts/2/3.jpg)
+![Trello board titled Hawaii Vacation, with lists for plans, food, activities, and sights](/assets/laith/posts/2/3.jpg)
 
 You can see I added few more labels that are not related to GTD approach, I will explain here how that should be used but let me define each pillar.
 

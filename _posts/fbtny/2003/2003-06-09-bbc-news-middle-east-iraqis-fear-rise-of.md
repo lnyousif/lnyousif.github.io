@@ -10,3 +10,7 @@ image:
 ---
 
 [BBC NEWS | Middle East | Iraqis fear rise of clerics](https://news.bbc.co.uk/2/hi/middle_east/2975198.stm)
+
+## What people feared losing
+
+The BBC interviews a student, a salon owner and people at a church in Baghdad. Their concerns are about choices in everyday life, including dress and work, not simply which parties would hold office.

@@ -18,3 +18,7 @@ Its very interesting that after nearly seven years and hundreds of thousands of 
 
   
 [UK government lawyer said Iraq War was illegal](https://www.reuters.com/article/idUSLDE60P1I9)
+
+## The legal advisers’ evidence
+
+The [official Iraq Inquiry report, volume II](https://assets.publishing.service.gov.uk/media/5a80b6a640f0b62302695161/The_Report_of_the_Iraq_Inquiry_-_Volume_II.pdf#page=380), gives the context for the legal team’s advice and its disagreement about authorization. It is the inquiry’s later record, not a copy of the Reuters dispatch.

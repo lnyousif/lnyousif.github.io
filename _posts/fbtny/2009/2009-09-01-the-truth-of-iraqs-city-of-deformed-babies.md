@@ -13,3 +13,7 @@ image:
 
   
 [The Truth Of Iraq's City Of Deformed Babies](https://news.sky.com/story/720205/the-truth-of-iraqs-city-of-deformed-babies)
+
+## Clinical observations and open questions
+
+The original Sky link is retained. In [separate BBC reporting from 2010](/posts/bbc-news-disturbing-story-of-fallujas-birth/), a Fallujah pediatrician describes what she was seeing at the hospital. Clinical observations raised questions that the reporting did not settle; they do not establish population rates or a cause.

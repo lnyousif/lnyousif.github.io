@@ -13,3 +13,7 @@ Some Iraqi refugees in Syria are stuck in a no-man’s land. Those who may want 
 
   
 [When Iraq's Middle Class Flee, They Often Get Poor](https://www.npr.org/templates/story/story.php?storyId=17122673&ft=1&f=1001)
+
+## What happened when savings ran out
+
+The NPR item describes families who had arrived in Syria with resources but had few ways to replace them. A [separate UNHCR report from 2008](https://www.unhcr.org/news/iraqi-refugees-syria-hit-increased-food-and-fuel-prices) follows that problem into the next year: as savings ran down and prices rose, more families turned to food assistance. It is not a copy of the NPR story.

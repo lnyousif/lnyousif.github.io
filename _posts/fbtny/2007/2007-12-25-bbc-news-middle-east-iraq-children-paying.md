@@ -11,3 +11,7 @@ image:
 ---
 
 [BBC NEWS | Middle East | Iraq children 'paying high price'](https://news.bbc.co.uk/2/hi/middle_east/7156399.stm)
+
+## What UNICEF was measuring
+
+The BBC’s 2007 report brings together indicators of children’s lives that often get separated: schooling, displacement, access to water and health services. Read the reported numbers in that period, not as a description of Iraq today.

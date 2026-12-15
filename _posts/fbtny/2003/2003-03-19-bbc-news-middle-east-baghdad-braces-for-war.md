@@ -13,3 +13,7 @@ As the final hours of peace tick by, the residents of the Iraqi capital, Baghdad
 
   
 [BBC NEWS | Middle East | Baghdad braces for war](https://news.bbc.co.uk/2/hi/middle_east/2863719.stm)
+
+## Preparing for the unknown
+
+The BBC dispatch follows how people in Baghdad were preparing: finding somewhere to stay, putting away food, and trying to store water. The reporter’s encounters at the market give those preparations a more personal scale than the headline.

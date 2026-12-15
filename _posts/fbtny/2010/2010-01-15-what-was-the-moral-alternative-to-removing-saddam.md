@@ -13,3 +13,7 @@ I know that I got many things wrong in the run-up to the 2003 war, but, in spite
 
   
 [What was the moral alternative to removing Saddam Hussein?](https://www.slate.com/id/2186763/)
+
+## An argument revisited
+
+This Slate piece was part of a fifth-anniversary series asking writers who had supported the invasion to revisit their reasoning. It is the writer’s retrospective argument, not a straight news report or a statement of this blog’s position.

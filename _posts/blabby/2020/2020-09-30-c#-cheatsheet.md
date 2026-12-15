@@ -1232,3 +1232,6 @@ var path = @"C:\Users\escap\Source\Repos\ConsoleApp1\ConsoleApp1\Main.cs";
 
 # Create File
 
+## C# reference
+
+This is a personal cheat sheet. For the language rules behind these examples, see Microsoft’s [C# collections reference](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/collections) and [statement reference](https://learn.microsoft.com/dotnet/csharp/language-reference/language-specification/statements). The separate JavaScript example uses a different language.

@@ -18,4 +18,4 @@ All those people, among many other family members, were forced out of their home
 
 This map shows how far we are scattered around the world. We were mostly in Baghdad.  
  
-![image](/assets/laith/posts/2016/images/tumblr_inline_o0lm25F7DC1sa3coh_540.png)
+![World map with pins marking where members of Laith’s extended family settled](/assets/laith/posts/2016/images/tumblr_inline_o0lm25F7DC1sa3coh_540.png)

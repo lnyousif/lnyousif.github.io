@@ -125,3 +125,7 @@ The real Sumerian tablet featuring Ishtar, standing on two goats… reflects the
 peaceful nature of her  
   
 Ishtar is shown here with her scepture
+
+## The gods and their cities
+
+The [Ancient Mesopotamian Gods and Goddesses project](https://oracc.museum.upenn.edu/amgg/index.html) is a useful companion to this overview. Its [entry on Inana and Ištar](https://oracc.museum.upenn.edu/amgg/listofdeities/inanaitar/index.html) follows the goddess across different languages, cities, and periods, rather than treating her as a single fixed character.

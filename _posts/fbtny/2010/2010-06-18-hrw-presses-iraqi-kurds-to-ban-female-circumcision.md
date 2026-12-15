@@ -15,3 +15,7 @@ A report issued by the group on Wednesday said the practice was widespread in Ir
 
   
 [HRW presses Iraqi Kurds to ban female circumcision - BBC News](https://news.bbc.co.uk/2/hi/world/middle_east/10327619.stm)
+
+## The report behind the BBC story
+
+[Human Rights Watch’s 2010 report](https://www.hrw.org/report/2010/06/16/they-took-me-and-told-me-nothing/female-genital-mutilation-iraqi-kurdistan) explains the interviews behind its recommendation. It is evidence about the period covered, not a statement about current prevalence or law.

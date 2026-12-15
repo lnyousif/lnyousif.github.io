@@ -14,3 +14,7 @@ A tape of a September shootout in Baghdad involving Blackwater USA leaves Iraqiâ
 
   
 [Iraqis See U.S. Contractors, Troops the Same](https://www.npr.org/templates/story/story.php?storyId=17307607&ft=1&f=1001)
+
+## How Iraqis saw private contractors
+
+[NPRâ€™s original report at VPM](https://www.vpm.org/npr-news/2007-12-17/iraqis-see-u-s-contractors-troops-the-same/) centers Iraqi perspectives on a distinction that was often taken for granted in U.S. coverage. The question was not just what uniforms looked like, but who could be held accountable.

@@ -97,7 +97,7 @@ How to Process your inbox? If a card does not have a label that means it needs t
 
 *   **Home , Office** : Cards that require being at a specific location, otherwise no need to select a context. 
 
-![image](/assets/laith/posts/2/1.jpg)
+![Getting Things Done flowchart: process inbox items into actions, reference, calendar, or follow-up](/assets/laith/posts/2/1.jpg)
 
 Where is my Trello GTD dashboard?
 ---------------------------------

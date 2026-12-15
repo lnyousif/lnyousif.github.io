@@ -17,3 +17,7 @@ I am reading a book called “Imperial life in the emerald city”<div>and this 
 **CENTCOM**: Whats an Assyrian Treasure?  
 **BODINE**: Go read the early chapters of your bible, its old stuff, its relay relay valuable , we need to save it.  
 **CENTCOM**: OKay, we’ll see what we can do.
+
+## Where the passage comes from
+
+[Rajiv Chandrasekaran’s Imperial Life in the Emerald City](https://www.bloomsbury.com/uk/imperial-life-in-the-emerald-city-9781408807231/) describes the occupation administration inside Baghdad’s Green Zone. In the episode Laith singles out, diplomat Barbara Bodine tries to explain to officials why the antiquities need protecting.

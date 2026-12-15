@@ -10,3 +10,7 @@ image:
 ---
 
 [BBC NEWS | Middle East | Odierno warning on Iraq security](https://news.bbc.co.uk/2/hi/middle_east/7618553.stm)
+
+## A warning at the handover
+
+This BBC dispatch records what Ray Odierno said when taking over from David Petraeus. His warning was that the decline in violence did not settle the political disputes that could undo it.

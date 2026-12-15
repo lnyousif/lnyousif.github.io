@@ -18,3 +18,7 @@ In 2340 BC, the great Akkadian military leader, Sargon, conquered Sumer and buil
 But Sargon’s ambitious empire lasted for only a blink of an eye in the long time spans of Mesopotamian history. In 2125 BC, the Sumerian city of Ur in southern Mesopotamia rose up in revolt, and the Akkadian empire fell before a renewal of Sumerian city-states.
 
 Mesopotamia is the suspected spot known as the “Garden of Eden.” Ur of the Chaldees, and that’s where Abraham came from, (that’s just north of the traditional site of the Garden of Eden, about twenty-five miles northeast of Eridu, at present Mughair), was a great and famous Sumerian city, dating from this time. Predating the Babylonian by about 2,000 years, was Noah, who lived in Fara, 100 miles southeast of Babylon (from Bab-ili, meaning “Gate of God”). The early Assyrians, some of the earliest people there, were known to be warriors, so the first wars were fought there, and the land has been full of wars ever since. The Assyrians were in the northern part of Mesopotamia and the Babylonians more in the middle and southern part.
+
+## From clay tablets to a city
+
+The Met’s [Uruk: The First City](https://www.metmuseum.org/essays/uruk-the-first-city) makes the early urban history here tangible through writing tablets, seal impressions, and architecture. This archive also follows [a much later return of cuneiform tablets to Baghdad](/posts/iraqi-tablets-back-in-baghdad/).

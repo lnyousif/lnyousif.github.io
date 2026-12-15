@@ -13,3 +13,7 @@ Alarmed that the disqualification of hundreds of candidates from upcoming parlia
 
   
 [Biden going to Iraq due to concerns about candidates barred from elections](https://www.washingtonpost.com/wp-dyn/content/article/2010/01/21/AR2010012104269.html)
+
+## What brought Biden to Baghdad
+
+The Washington Post article covers American concerns about candidates being barred before the 2010 election. The [subsequent account of the appeals panel](/posts/bbc-news-iraq-lifts-election-ban-on-suspected/) picks up what happened to the eligibility ban.

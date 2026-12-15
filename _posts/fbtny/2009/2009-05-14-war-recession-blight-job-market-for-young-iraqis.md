@@ -14,3 +14,7 @@ Israa, a 23-year-old college student, said she’s worried about the job market 
 
   
 [War, recession blight job market for young Iraqis - CNN.com](https://www.cnn.com/2009/WORLD/meast/05/13/iraq.graduation/index.html?iref=24hours)
+
+## Graduating into uncertainty
+
+CNN spoke with students at Mustansiriya University about what they hoped to do after graduation. Their answers range from finding any job to working in government or with people overseas. The individual plans give a clearer picture than the unemployment question alone.
