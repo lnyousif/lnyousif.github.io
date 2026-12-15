@@ -1,0 +1,14 @@
+---
+layout: base
+---
+<article class="landing verse poem-page" lang="ar" dir="rtl">
+  <header>
+    <a class="kicker" href="{{ '/categories/shahrazad/' | relative_url }}" lang="en" dir="ltr">Shahrazad &nbsp; / &nbsp; Arabic poetry</a>
+    <h1 id="{{ page.title | slugify | escape }}">{{ page.title | escape }}</h1>
+    <time datetime="{{ page.date | date: '%F' }}" lang="en" dir="ltr">{{ page.date | date: '%-d %B %Y' }}</time>
+  </header>
+  <div class="stanzas">{{ content }}</div>
+  <p class="byline">ليث يوسف</p>
+  <div class="screen-only">{% include components/tag-list.html tags=page.tags separator=" · " %}</div>
+</article>
+{% include components/related-posts.html %}

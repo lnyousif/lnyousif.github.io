@@ -1,4 +1,5 @@
 ---
+layout: poem
 title: "ديمقراطية الكراهية"
 date: "2007-07-01"
 author: Laith Yousif
@@ -6,8 +7,6 @@ categories: [ shahrazad ]
 tags: [ عربي , شعر ]
 
 ---
-
-# ديمقراطية الكراهية
 
 أحباب وأغراب  
 نحب بعفوية  

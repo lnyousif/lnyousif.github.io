@@ -273,3 +273,24 @@ body.dark-mode {
   .reading-neighbors, .post-reading li a { grid-template-columns: 1fr; }
   .post-reading time { margin-bottom: .2rem; }
 }
+
+.layout-poem #breadcrumbs { display: none; }
+.poem-page header h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  margin: .6rem 0;
+  scroll-margin-top: 5rem;
+}
+.poem-page .stanzas, .poem-page .byline {
+  font-family: "Geeza Pro", "Noto Naskh Arabic", "Traditional Arabic", "Times New Roman", serif;
+  letter-spacing: normal;
+}
+.poem-page .stanzas { font-size: clamp(1.25rem, 3vw, 1.45rem); }
+@media print {
+  .layout-poem .post-reading, body:has(.poem-page) footer { display: none; }
+  .poem-page header { break-after: avoid; padding: .5rem; }
+  .poem-page header h1 { font-size: 22pt; }
+  .poem-page .stanzas { font-size: 14pt; line-height: 1.55; }
+  .poem-page .stanzas p { break-inside: avoid; }
+  .poem-page .byline { break-before: avoid; margin-top: 1rem; }
+  .poem-page a::after { content: none; }
+}
