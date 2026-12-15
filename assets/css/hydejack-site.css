@@ -78,7 +78,7 @@ body.dark-mode {
   margin-top: .5rem;
 }
 
-#journal-search-form :is(input, button) {
+#journal-search-form :is(input, button, select) {
   padding: .55rem .8rem;
   border: 1px solid var(--border-color);
   border-radius: .35rem;
@@ -87,7 +87,16 @@ body.dark-mode {
   font: inherit;
 }
 
-#journal-search-form input { flex: 1; min-width: 10rem; }
+#journal-search-form input { flex: 1 1 12rem; min-width: 0; }
+#journal-search-form select { max-width: 100%; min-width: 0; }
+#journal-search-form button { cursor: pointer; }
+#journal-search-form button[type=submit] { background: #16645b; color: white; }
+#journal-search-form :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+#journal-search-results { list-style: none; padding: 0; }
+#journal-search-results li { border-top: 1px solid var(--border-color); padding: 1rem 0; overflow-wrap: anywhere; }
+#journal-search-results a { display: block; font-size: 1.2rem; font-weight: bold; }
+#journal-search-results p { margin: .4rem 0 0; }
+#journal-search-results mark { background: #ffe5a4; color: #372812; padding: 0; }
 
 @media (min-width: 1220px) {
   #_main .journal-hero {

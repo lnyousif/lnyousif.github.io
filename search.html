@@ -4,13 +4,28 @@ title: Search
 permalink: /search/
 ---
 <form id="journal-search-form" role="search" data-index="{{ '/assets/search-index.json' | relative_url }}">
-  <label for="journal-search-query">Search posts by title, topic, or description</label>
+  <label for="journal-search-query">Search all {{ site.posts.size }} posts in English or Arabic</label>
   <div>
-    <input type="search" id="journal-search-query" name="q" required>
+    <input type="search" id="journal-search-query" name="q" dir="auto" placeholder="Try Mosul or بغداد">
     <button type="submit">Search</button>
+  </div>
+  <div>
+    <select name="section" aria-label="Section">
+      <option value="">All sections</option>
+      <option value="iraq-blog">Baghdad To New York</option>
+      <option value="blabbing">Blabbing Wisefully</option>
+      <option value="shahrazad">Shahrazad Arabic Poetry</option>
+      <option value="baghdad-to-brooklyn">Baghdad To Brooklyn</option>
+    </select>
+    <select name="year" aria-label="Year">
+      <option value="">All years</option>
+      {% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+      {% for year in years %}<option>{{ year.name }}</option>{% endfor %}
+    </select>
+    <button type="reset">Clear</button>
   </div>
 </form>
 <p id="journal-search-status" role="status"></p>
-<ul id="journal-search-results" class="related-posts"></ul>
+<ul id="journal-search-results"></ul>
 <noscript><p><a href="{{ '/posts/' | relative_url }}">Browse the writing archive</a></p></noscript>
 <script src="{{ '/assets/js/journal-search.js' | relative_url }}" defer></script>

@@ -6,6 +6,9 @@ layout: null
   {
     "title": {{ post.title | strip_html | jsonify }},
     "url": {{ post.url | relative_url | jsonify }},
+    "date": {{ post.date | date: '%Y-%m-%d' | jsonify }},
+    "section": {{ post.categories.first | jsonify }},
+    "body": {{ post.content | replace: '<br />', ' ' | replace: '</p>', ' ' | replace: '</li>', ' ' | strip_html | normalize_whitespace | jsonify }},
     "description": {{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 240 | jsonify }},
     "topics": {{ post.categories | concat: post.tags | join: ' ' | jsonify }}
   }{% unless forloop.last %},{% endunless %}
