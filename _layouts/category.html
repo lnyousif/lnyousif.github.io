@@ -1,7 +1,54 @@
 ---
 layout: page
 ---
+{% case page.title %}
+{% when "blabbing" %}
+  <div class="landing blab">
+    <header class="opening">
+      <div>
+        <p class="kicker">Laith Yousif &nbsp; / &nbsp; Comedy &amp; code</p>
+        <h1>Blabbing <i>Wisefully</i></h1>
+        <p>I write code. I also do stand-up. In both cases I usually find out what doesn’t work in front of other people.</p>
+        <a class="set-link" href="/posts/my-standup-comedy/">Watch a set &rarr;</a>
+      </div>
+      <img src="/assets/laith/images/standup-microphone.jpg" alt="" width="960" height="540">
+    </header>
+    <div class="blab-picks">
+      <a href="/posts/how-this-all-started/"><span class="kicker">Computers</span>My first computer, a Mattel Aquarius</a>
+      <a href="/posts/hells-kitchen/"><span class="kicker">Comedy</span>Hell’s Kitchen, a sketch</a>
+      <a href="/pages/blabbing/"><span class="kicker">Projects</span>What I’ve been building</a>
+    </div>
+    <h2>All the blabbing</h2>
+    {% include journal-taxonomy-posts.html %}
+  </div>
+{% when "shahrazad" %}
+  <div class="landing verse">
+    <header>
+      <p class="kicker">Shahrazad &nbsp; / &nbsp; Arabic poetry</p>
+      <h1 lang="ar" dir="rtl">شهرزاد</h1>
+      <p lang="ar" dir="rtl">حيث أنسج الكلمات في أبيات عربية.</p>
+    </header>
+    {% assign poem = page.posts.first %}
+    {% if poem %}
+      <section lang="ar" dir="rtl">
+        <h2><a href="{{ poem.url | relative_url }}">{{ poem.title | escape }}</a></h2>
+        <time datetime="{{ poem.date | date: '%F' }}" lang="en" dir="ltr">{{ poem.date | date: '%-d %B %Y' }}</time>
+        <div class="stanzas">{{ poem.content | split: '</h1>' | last }}</div>
+        <p class="byline">ليث يوسف</p>
+      </section>
+      {% if page.posts.size > 1 %}
+        <div lang="ar" dir="rtl">
+          <h2>المزيد من القصائد</h2>
+          {% for item in page.posts offset:1 %}
+            <p><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></p>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endif %}
+  </div>
+{% else %}
 {% if page.title == "iraq-blog" %}
   <p><a href="{{ '/iraq-timeline/' | relative_url }}">Explore the Iraq timeline, 2002–2026 →</a></p>
 {% endif %}
 {% include journal-taxonomy-posts.html %}
+{% endcase %}

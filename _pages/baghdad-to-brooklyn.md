@@ -1,5 +1,6 @@
 ---
 title: Baghdad to Brooklyn
+layout: base
 icon: fas fa-book
 order: 4
 description: Baghdad to Brooklyn — An Ordinary Journey Through Extraordinary Times. Laith Yousif's memoir of Baghdad, Dubai and New York. Out now, a Kirkus Reviews "Get It" pick.
@@ -10,12 +11,12 @@ image: /assets/img/book-cover.jpg
 
 <link rel="stylesheet" href="{{ '/assets/css/author-home.css' | relative_url }}" />
 
-<div class="ly-home ly-bookpage">
-  <p class="ly-book__sub">An Ordinary Journey Through Extraordinary Times &mdash; a memoir by Laith Yousif</p>
-
-  <div class="ly-book__top">
+<article class="ly-home ly-bookpage landing memoir">
+  <div class="opening">
     <div>
-      {% include book-bestseller.html %}
+      <p class="kicker">A memoir by Laith Yousif</p>
+      <h1>Baghdad <i>to</i> Brooklyn</h1>
+      <p class="ly-book__sub">An Ordinary Journey Through Extraordinary Times</p>
 
       <p class="ly-hook">
         I left Baghdad to get away from buildings getting blown up. I moved to
@@ -26,16 +27,8 @@ image: /assets/img/book-cover.jpg
         <a class="ly-btn ly-btn--primary" href="{{ '/buy/' | relative_url }}">
           Choose a retailer &rarr;
         </a>
-        <a class="ly-btn ly-btn--ghost" href="#excerpt">Read an excerpt</a>
+        <a class="ly-btn ly-btn--ghost" href="{{ '/excerpt/' | relative_url }}">Read an excerpt</a>
       </div>
-
-      <a class="ly-kirkus"
-         href="https://www.kirkusreviews.com/book-reviews/laith-yousif/baghdad-to-brooklyn/"
-         target="_blank" rel="noopener noreferrer">
-        <span class="ly-kirkus__stamp">Get It</span>
-        <span class="ly-kirkus__who">Kirkus Reviews</span>
-        <span class="ly-kirkus__what">Read the review &rarr;</span>
-      </a>
     </div>
 
     {% if book_cover %}
@@ -47,6 +40,12 @@ image: /assets/img/book-cover.jpg
     {% endif %}
   </div>
 
+  <div class="recognition">
+    {% include book-bestseller.html %}
+    <a class="review-link" href="https://www.kirkusreviews.com/book-reviews/laith-yousif/baghdad-to-brooklyn/" target="_blank" rel="noopener noreferrer">
+      <strong>“Get It”</strong> Kirkus Reviews &rarr;
+    </a>
+  </div>
   <p class="ly-synopsis">
     A boy grows up in Al-Dora, in a house his father built by working for free.
     A young engineer leaves Iraq in 1998 with a borrowed $700 and a passport
@@ -135,4 +134,4 @@ image: /assets/img/book-cover.jpg
       </a>
     </div>
   </section>
-</div>
+</article>
