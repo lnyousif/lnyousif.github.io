@@ -370,3 +370,32 @@ body.dark-mode {
 .post-share input { width: 100%; min-width: 0; padding: .5rem; font: inherit; }
 .post-share [hidden], .post-share [role=status]:empty { display: none; }
 @media print { .post-share { display: none; } }
+
+#_sidebar .sidebar-about { position: relative; }
+#_sidebar .drawer-close {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffffff80;
+  border-radius: 50%;
+  background: transparent;
+  color: white;
+  font: 400 1.8rem/1 var(--journal-sans);
+  cursor: pointer;
+}
+#_sidebar .drawer-close[hidden] { display: none; }
+#_sidebar :is(a,button,summary):focus-visible {
+  outline: 3px solid #ffc698;
+  outline-offset: 3px;
+}
+#_sidebar .sidebar-nav-item[aria-current=page] {
+  color: #ffc698;
+  text-decoration-thickness: 2px;
+}
+#_main :is(a,button,summary):focus-visible, #_navbar a:focus-visible {
+  outline: 2px solid var(--journal-rust);
+  outline-offset: 3px;
+}
+#_main :is(a,button,summary,input,select) { scroll-margin-top: 6rem; }

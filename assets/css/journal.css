@@ -369,3 +369,16 @@ main h2.journal-label {
   font-size: .78rem;
   line-height: 1.35;
 }
+
+.journal-skip {
+  position: fixed;
+  z-index: 1100;
+  top: .6rem;
+  left: .6rem;
+  transform: translateY(-180%);
+  padding: .75rem 1rem;
+  background: #fff;
+  color: #142c40;
+  font: 600 1rem/1.5 var(--journal-sans);
+}
+.journal-skip:focus { transform: none; outline: 3px solid #93401f; }
