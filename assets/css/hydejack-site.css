@@ -294,3 +294,53 @@ body.dark-mode {
   .poem-page .byline { break-before: avoid; margin-top: 1rem; }
   .poem-page a::after { content: none; }
 }
+
+.post .read-estimate {
+  margin: .45rem 0 1rem;
+  font: 600 .86rem/1.4 var(--journal-sans);
+  color: var(--journal-quiet);
+}
+.read-progress { position: fixed; z-index: 1050; border: 0; }
+.read-progress {
+  appearance: none;
+  inset: 0 0 auto;
+  width: 100%;
+  height: 4px;
+  background: var(--journal-line);
+  color: var(--journal-rust);
+  pointer-events: none;
+}
+.read-progress::-webkit-progress-bar { background: var(--journal-line); }
+.read-progress::-webkit-progress-value { background: var(--journal-rust); }
+.read-progress::-moz-progress-bar { background: var(--journal-rust); }
+#_navbar:has(.read-top) { transform: none !important; }
+.read-top:not([hidden]) {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+  justify-content: center;
+  min-width: 46px;
+  min-height: 46px;
+  padding: 0 1rem;
+  border-radius: 2rem;
+  color: white;
+  background: #173249;
+  box-shadow: 0 2px 10px #0003;
+  font: 600 .88rem/1 var(--journal-sans);
+  cursor: pointer;
+}
+.read-top span:first-child { font-size: 1.35rem; }
+.read-top:hover { background: #93401f; }
+.read-top:focus-visible { outline: 3px solid var(--journal-rust); outline-offset: 3px; }
+@media (max-width: 26rem) {
+  .read-top:not([hidden]) { padding: 0; right: .65rem; }
+  .read-top span:last-child { display: none; }
+}
+@media print {
+  .read-progress, .read-top:not([hidden]) { display: none; }
+}
