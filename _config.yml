@@ -18,7 +18,7 @@ accent_color: "#93401f"
 theme_color: "#173249"
 font: '"Instrument Sans", system-ui, sans-serif'
 font_heading: 'Fraunces, Georgia, serif'
-google_fonts: 'Fraunces:500,600,700|Instrument+Sans:400,500,600,700'
+google_fonts: false
 copyright: © Laith Yousif. Some rights reserved.
 
 menu:
