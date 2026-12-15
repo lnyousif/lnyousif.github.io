@@ -1,0 +1,37 @@
+{% assign reading = site.data.post_reading[page.url] %}
+{% assign section = page.categories.first %}
+{% case section %}
+  {% when 'iraq-blog' %}{% assign section_title = 'Baghdad To New York' %}
+  {% when 'blabbing' %}{% assign section_title = 'Blabbing Wisefully' %}
+  {% when 'shahrazad' %}{% assign section_title = 'Shahrazad Arabic Poetry' %}
+  {% when 'baghdad-to-brooklyn' %}{% assign section_title = 'Baghdad To Brooklyn' %}
+  {% else %}{% assign section_title = section | capitalize %}
+{% endcase %}
+<nav class="post-reading" aria-label="More posts">
+  <a class="reading-index" href="{{ '/categories/' | append: section | append: '/' | relative_url }}">All posts in {{ section_title | escape }} →</a>
+  {% if reading.older or reading.newer %}
+    <div class="reading-neighbors">
+      {% if reading.older %}
+        <a rel="prev" href="{{ reading.older.url | relative_url }}">
+          <span>← Older post</span><bdi>{{ reading.older.title | escape }}</bdi>
+        </a>
+      {% endif %}
+      {% if reading.newer %}
+        <a rel="next" href="{{ reading.newer.url | relative_url }}">
+          <span>Newer post →</span><bdi>{{ reading.newer.title | escape }}</bdi>
+        </a>
+      {% endif %}
+    </div>
+  {% endif %}
+  {% if reading.stories.size > 0 %}
+    <h2>Related stories</h2>
+    <ul role="list">
+      {% for story in reading.stories %}
+        <li><a href="{{ story.url | relative_url }}">
+          <time datetime="{{ story.date | date: '%F' }}">{{ story.date | date: '%-d %b %Y' }}</time>
+          <bdi>{{ story.title | escape }}</bdi>
+        </a></li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</nav>
