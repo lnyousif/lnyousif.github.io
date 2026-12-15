@@ -1,0 +1,121 @@
+# Search titles, descriptions and social cards. Keep visible headings independent.
+"/":
+  - Laith Yousif — Author, Engineer and Stand-Up Comic
+  - "Laith Yousif writes about Iraq, growing up in Baghdad and starting over in New York. Read his memoir Baghdad to Brooklyn, explore his archive or watch a comedy set."
+  - author
+"/pages/fbtny/":
+  - From Baghdad to New York — Stories from Iraq
+  - "Explore Laith Yousif’s Iraq blog, from Baghdad’s booksellers to the artists, musicians and museum staff rebuilding cultural life in Mosul and Basra."
+  - iraq
+"/categories/iraq-blog/":
+  - Iraq Blog — The Complete Archive
+  - "Browse Laith Yousif’s posts on Iraq since 2002, including reporting on daily life, the war, ancient sites, contemporary art and music."
+  - iraq
+"/categories/blabbing/":
+  - Blabbing Wisefully — Comedy and Code
+  - "Watch Laith Yousif perform stand-up, read his comedy sketches and follow his programming notes, from his first computer to C# and Git."
+  - blabbing
+"/categories/shahrazad/":
+  - Shahrazad — Arabic Poetry | شهرزاد
+  - "Read Laith Yousif’s poetry in Arabic, including ديمقراطية الكراهية, a poem about exile, identity and the distance between two cultures."
+  - poetry
+"/posts/hateful-democray/":
+  - ديمقراطية الكراهية — ليث يوسف
+  - "قصيدة لليث يوسف عن الغربة والحنين والعنصرية بين عالمين. «في دروب الغربة بحثنا عن حب عن جنون عن هدوء»."
+  - poetry
+"/pages/baghdad-to-brooklyn/":
+  - Baghdad to Brooklyn — A Memoir by Laith Yousif
+  - "From Baghdad through Dubai to New York, Laith Yousif recounts a childhood shaped by war and a new life after September 11. Read an excerpt or find the book."
+  - book
+"/categories/baghdad-to-brooklyn/":
+  - Baghdad to Brooklyn — Book News
+  - "Read Laith Yousif’s notes on writing and publishing his memoir, Baghdad to Brooklyn."
+  - book
+"/posts/":
+  - Writing Archive — Iraq, Memoir, Comedy and Technology
+  - "Find Laith Yousif’s essays, Iraq dispatches, Arabic poetry, comedy sketches and programming guides by year or subject."
+  - author
+"/iraq-timeline/":
+  - Iraq Timeline — Art, Music and Museums Since 2002
+  - "Follow Iraqi artists, musicians and museum collections through the years. Browse Laith Yousif’s selected stories by year or subject."
+  - iraq
+"/about/":
+  - About Laith Yousif
+  - "Meet Laith Yousif, a Baghdad-born author, engineer, stand-up comic and 9/11 survivor living in Brooklyn. Explore his memoir, writing and interviews."
+  - author
+"/pages/blabbing/":
+  - Blabby.me — Software Projects and Essays
+  - "Explore Laith Yousif’s programming projects and the story of Blabby.me, his original blog."
+  - tech
+"/pages/shahrazad/":
+  - Shahrazad — Arabic Verse
+  - "Discover Shahrazad, Laith Yousif’s collection of poems and reflections in Arabic."
+  - poetry
+"/posts/iraqprotest/":
+  - Iraq Protests
+  - "Yasir Abdulrahman recalls his hopes for freedom after the 2003 invasion in a quote shared during Iraq’s 2015 protests."
+  - iraq
+"/posts/iraqifamily-70s/":
+  - Iraq in the 1970s
+  - "An Iraqi family gathers around a swimming pool in the 1970s. At the water’s edge, a man holds an acoustic guitar."
+  - iraq
+"/posts/99/":
+  - The Iraqis’ Advocate in Amman — Video
+  - "Watch The Iraqis’ Advocate in Amman and read the archive’s companion report on the rules for Iraqis entering Jordan."
+  - iraq
+"/posts/youtube/":
+  - Iraq in Photos — Video
+  - "Watch Iraq in Photos, a video preserved in Laith Yousif’s From Baghdad to New York archive."
+  - iraq
+"/posts/iraq-recent-history/":
+  - Modern Iraqi History, 1914–2001
+  - "Follow Iraq’s modern history from the Ottoman Empire’s entry into World War I through the end of the twentieth century."
+  - iraq
+"/posts/iraq-history/":
+  - Iraq’s Ancient History — Mesopotamia and Its Cities
+  - "Explore early cities in Mesopotamia and how the tablets, seals and architecture of Uruk document life in ancient Iraq."
+  - iraq
+"/posts/the-cradle-of-civilization/":
+  - The Cradle of Civilization — Ancient Iraq
+  - "An introduction to Mesopotamia, with links to the stories behind the artifacts of ancient Iraq and the conservation of the Mosul Museum’s lion of Nimrud."
+  - museums
+"/posts/this-is-what-iraq-is-going-through/":
+  - A Street in Qayyara — Iraq in 2016
+  - "A photograph and dispatch from CNN correspondent Arwa Damon in Qayyara, preserved in the Iraq archive in August 2016."
+  - iraq
+"/posts/asleep-on-the-roof/":
+  - Asleep on the Roof — Baghdad Bureau
+  - "A July 2008 entry from the New York Times Baghdad Bureau, shared in Laith Yousif’s Iraq archive."
+  - iraq
+"/posts/c-cheatsheet/":
+  - C# Cheat Sheet — Syntax and Examples
+  - "A quick reference for C# syntax, with code examples for declaring variables, writing methods and using access modifiers."
+  - tech
+"/posts/gtd-trello-way-revistid/":
+  - Getting Things Done with Trello, Revisited
+  - "Laith Yousif revisits his system for organizing tasks in Trello using David Allen’s Getting Things Done method."
+  - tech
+"/posts/my-standup-comedy/":
+  - Laith Yousif — Stand-Up Comedy
+  - "Watch a stand-up set from Laith Yousif, the Baghdad-born writer and comedian behind Blabbing Wisefully."
+  - blabbing
+"/posts/return-to-mosul-museum/":
+  - The Mosul Museum Reopens for an Art Exhibition
+  - "Al-Ghad Radio brought 29 artists to the old reception hall of the Mosul Museum. Laith Yousif looks at the pictures that deserved more attention."
+  - museums
+"/posts/oud-and-poetry-in-mosul/":
+  - Oud and Poetry in Mosul
+  - "Oud player Khaled Mohammed Ali and poet Walid Al-Sarraf share an evening at Al-Tatanchi House in Mosul."
+  - music
+"/search/":
+  - Search the Writing Archive
+  - "Search Laith Yousif’s articles and poetry in English and Arabic. Narrow your results by year or section."
+  - author
+"/tags/":
+  - Writing by Topic
+  - "Find stories about Iraq, comedy, memoir, programming and Arabic poetry in Laith Yousif’s writing archive."
+  - author
+"/categories/":
+  - Blogs and Collections
+  - "Explore From Baghdad to New York, Blabbing Wisefully, Shahrazad Arabic poetry and news about the memoir Baghdad to Brooklyn."
+  - author
