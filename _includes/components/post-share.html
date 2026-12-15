@@ -1,0 +1,11 @@
+{% assign share_url = page.url | absolute_url %}
+{% assign share_title = page.title | strip_html | normalize_whitespace %}
+<div class="post-share" role="group" aria-label="Share this post" data-url="{{ share_url | escape }}" data-title="{{ share_title | escape }}">
+  <button type="button" data-share hidden>Share</button>
+  <button type="button" data-copy hidden>Copy link</button>
+  {% comment %}A share draft has no recipient. HTMLProofer requires one for ordinary contact links.{% endcomment %}
+  <a data-proofer-ignore href="mailto:?subject={{ share_title | url_encode | replace: '+', '%20' }}&amp;body={{ share_url | url_encode }}">Email</a>
+  <span role="status"></span>
+  <input type="text" aria-label="Post link" dir="ltr" value="{{ share_url | escape }}" readonly hidden>
+</div>
+<script defer src="{{ '/assets/js/post-share.js' | relative_url }}"></script>

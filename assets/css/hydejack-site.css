@@ -344,3 +344,29 @@ body.dark-mode {
 @media print {
   .read-progress, .read-top:not([hidden]) { display: none; }
 }
+
+.post-share {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  font: 600 .88rem/1.4 var(--journal-sans);
+}
+#_main .post-share :is(button, a) {
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: .65rem .9rem;
+  border: 1px solid var(--journal-line);
+  border-radius: .5rem;
+  font: inherit;
+  text-decoration: none;
+  color: var(--journal-ink);
+  background: var(--journal-tint);
+  cursor: pointer;
+}
+#_main .post-share :is(button, a):hover { border-color: var(--journal-rust); }
+.post-share :focus-visible { outline: 2px solid var(--journal-rust); outline-offset: 2px; }
+.post-share [role=status] { color: var(--journal-quiet); }
+.post-share input { width: 100%; min-width: 0; padding: .5rem; font: inherit; }
+.post-share [hidden], .post-share [role=status]:empty { display: none; }
+@media print { .post-share { display: none; } }
