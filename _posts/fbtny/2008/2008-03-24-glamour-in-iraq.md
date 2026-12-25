@@ -20,3 +20,5 @@ In the March 2008 segment, May Joseph, then director of the Iraqi House of Fashi
 A recollection published by Mathaf gives the fashion house’s work an earlier setting. Artist Batool Al-Fekaiki remembers visiting the House during a 1980 exhibition in Baghdad, when it gave traditional Hashemite dresses to visiting Arab women artists. The illustrated essay documents that visit, not the garment shown on CNN.
 
 [See the 1980 visit in Mathaf’s illustrated essay](https://mathaf.org.qa/en/encyclopedia/essays/photos-from-baghdad-notes-on-the-first-national-art-exhibition-for-arab-women-artists-1980/)
+
+An [illustrated 1980 catalogue held by the University of Exeter](https://humanities-collections.exeter.ac.uk/dame/s/en/item/63) shows another way the designers drew on Iraq’s heritage. One costume’s motifs are drawn from traditional rugs from Samawa in southern Iraq ([see the catalogue, PDF page 11](https://humanities-collections.exeter.ac.uk/dame/files/original/91a514b17f1ddffb16e2d4f29020f7333f238ac8.pdf#page=11)).
