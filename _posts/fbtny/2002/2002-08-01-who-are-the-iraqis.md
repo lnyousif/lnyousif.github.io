@@ -17,3 +17,5 @@ Twelve thousand years ago, they invented irrigated farming. They got to be so go
 ## A column, not a chronology
 
 Joe Bob Briggs wrote this as a UPI opinion column, not as a historical survey. For a sourced look at one subject it touches on, see the Met’s [essay on Uruk](https://www.metmuseum.org/essays/uruk-the-first-city), which grounds its account in specific objects and excavations.
+
+An earlier version of Briggs’s column appeared during the Gulf War in [the ASMSU Exponent, January 29, 1991, page 4](https://arc.lib.montana.edu/msu-exponent/objects/exp-083-27-001-024.pdf#page=4), where the same argument was presented as a numbered list. The [Montana State University Library catalogue](https://arc.lib.montana.edu/msu-exponent/item.php?id=3504) identifies the issue. This establishes the column’s earlier circulation, not the original publication date of the UPI version archived here.
