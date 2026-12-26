@@ -59,22 +59,29 @@
 
     {% assign alt = false %}
     {% unless hide_image %}{% if post.image %}
-      {% unless no_link_title %}<a href="{{ post.url | relative_url }}" class="no-hover no-print-link {% unless post.hide_image %}flip-project{% endunless %}" tabindex="-1">{% endunless %}
-        <div class="img-wrapper lead aspect-ratio sixteen-nine flip-project-img">
-          {% include_cached components/hy-img.html img=post.image alt=post.title width=864 height=486 %}
-        </div>
-      {% unless no_link_title %}</a>{% endunless %}
       {% assign alt = '' %}
     {% endif %}{% endunless %}
 
     {% include components/message.html text=post.description hide=hide_description alt=alt %}
   </header>
 
-  {% if no_excerpt %}
-    {{ post.content }}
-  {% else %}
-    {{ post.excerpt }}
+  <div class="post-copy">
+    {% unless hide_image %}{% if post.image %}
+      <div class="post-thumbnail">
+        {% unless no_link_title %}<a href="{{ post.url | relative_url }}" class="no-hover no-print-link" tabindex="-1">{% endunless %}
+          {% include_cached components/hy-img.html img=post.image alt=post.title width=864 height=486 %}
+        {% unless no_link_title %}</a>{% endunless %}
+      </div>
+    {% endif %}{% endunless %}
 
+    {% if no_excerpt %}
+      {{ post.content }}
+    {% else %}
+      {{ post.excerpt }}
+    {% endif %}
+  </div>
+
+  {% unless no_excerpt %}
     {% capture post_title %}<a class="heading flip-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>{% endcapture %}
     {% assign text = site.data.strings.continue_reading | default:"Continue reading <!--post_title-->" %}
     <footer>
@@ -82,5 +89,5 @@
         {{ text | replace:"<!--post_title-->", post_title }}
       </p>
     </footer>
-  {% endif %}
+  {% endunless %}
 </article>

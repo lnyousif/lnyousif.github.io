@@ -295,6 +295,28 @@ body.dark-mode {
   .poem-page a::after { content: none; }
 }
 
+/* Post covers are thumbnails, not full-width hero images. The body wraps
+   around them, while large media and code retain the available column. */
+#_main .post > .post-copy { display: flow-root; }
+#_main .post > .post-copy > .post-thumbnail {
+  float: right;
+  width: min(32%, 12rem);
+  margin: .2rem 0 .8rem clamp(.65rem, 2vw, 1.15rem);
+}
+#_main .post-thumbnail > a { display: block; border: 0; }
+#_main .post-thumbnail img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 10.5rem;
+  margin: 0;
+  object-fit: contain;
+  object-position: right top;
+  border-radius: .2rem;
+}
+#_main .post-copy > :is(figure, iframe, video, table, pre, .journal-video),
+#_main .post-copy > p:has(> img:only-child, > picture:only-child) { clear: both; }
+
 .post .read-estimate {
   margin: .45rem 0 1rem;
   font: 600 .86rem/1.4 var(--journal-sans);
