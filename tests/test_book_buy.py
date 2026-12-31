@@ -62,20 +62,27 @@ class BookBuyTest(unittest.TestCase):
         self.assertNotIn('Kindle', self.text)
         self.assertNotIn('Audiobook', self.text)
 
-    def test_exact_curated_retailers_no_tracking(self):
+    def test_exact_curated_retailers_only_approved_affiliate(self):
         links = [attrs['href'] for tag, attrs in self.page.elements if tag == 'a']
         external = [u for u in links if u.startswith('https:') and 'laithyousif.com' not in u]
         expected = {
             'https://www.amazon.com/dp/B0HHG9M6J1',
             'https://www.thriftbooks.com/w/baghdad-to-brooklyn-an-ordinary-journey-through-extraordinary-times_laith-yousif/60282703/',
             'https://tertulia.com/book/baghdad-to-brooklyn-an-ordinary-journey-through-extraordinary-times-laith-yousif/9798950391057',
+            'https://bookshop.org/p/books/baghdad-to-brooklyn-an-ordinary-journey-through-extraordinary-times/41c05881e6202131?aid=116756&ean=9798950391057&listref=swana-books',
             'https://www.lafeltrinelli.it/baghdad-to-brooklyn-ordinary-journey-libro-inglese-laith-yousif/e/9798950391057',
             'https://preigu.de/buecher/baghdad-to-brooklyn/136459812',
             'https://www.orellfuessli.ch/shop/home/artikeldetails/A1081550450',
         }
         self.assertEqual(len(external), len(expected))
         self.assertEqual(set(external), expected)
-        self.assertTrue(all(not urlparse(u).query and not urlparse(u).fragment for u in external))
+        self.assertTrue(all(not urlparse(u).fragment for u in external))
+        self.assertEqual([urlparse(u).query for u in external if urlparse(u).query],
+                         ['aid=116756&ean=9798950391057&listref=swana-books'])
+        affiliate = [attrs for attrs, _ in self.page.links if urlparse(attrs['href']).netloc == 'bookshop.org']
+        self.assertEqual(len(affiliate), 1)
+        self.assertEqual(affiliate[0].get('rel'), 'sponsored')
+        self.assertIn('Purchases through RAWI’s Bookshop.org affiliate link support independent booksellers and RAWI’s literary programs.', self.text)
 
     def test_retailer_groups_have_named_lists_and_explicit_countries(self):
         groups = self.page.retailer_groups
@@ -88,7 +95,8 @@ class BookBuyTest(unittest.TestCase):
             [(urlparse(url).netloc, label) for url, label in groups['retailers-us']],
             [('www.amazon.com', 'Amazon View paperback →'),
              ('www.thriftbooks.com', 'ThriftBooks View paperback →'),
-             ('tertulia.com', 'Tertulia View paperback →')],
+             ('tertulia.com', 'Tertulia View paperback →'),
+             ('bookshop.org', 'Bookshop.org via RAWI View paperback →')],
         )
         self.assertEqual(
             [(urlparse(url).netloc, label) for url, label in groups['retailers-europe']],
@@ -159,7 +167,7 @@ class BookBuyTest(unittest.TestCase):
     def test_rendered_older_purchase_ctas_reach_existing_page(self):
         site = ROOT / os.environ['BOOK_BUY_RENDERED_ROOT']
         landing = Page((site / 'buy/index.html').read_text())
-        self.assertEqual(sum(len(group) for group in landing.retailer_groups.values()), 6)
+        self.assertEqual(sum(len(group) for group in landing.retailer_groups.values()), 7)
         for _, output, count in self.ENTRY_POINTS:
             with self.subTest(output=output):
                 page = Page((site / output).read_text())
